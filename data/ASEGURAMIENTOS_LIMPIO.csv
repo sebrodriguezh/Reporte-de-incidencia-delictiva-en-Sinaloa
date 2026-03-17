@@ -1,0 +1,1028 @@
+AseguramientoID,OperativoID,Tipo_Articulo,Cantidad,Unidad_Medida
+1,101,fentanilo,7,Kilos
+2,101,fentanilo,40540,Pastillas
+3,101,vehículo,1,Pieza
+4,102,fentanilo,1000,Pastillas
+5,102,metanfetamina,1000,Dosis
+6,102,arma larga,1,Pieza
+7,103,arma larga,8,Pieza
+8,103,cartucho,300,Pieza
+9,103,cargador,38,Pieza
+10,103,narcóticos,,
+11,103,chalecos balísticos,,
+12,103,teléfono celular,3,Pieza
+13,105,cocaína,2805.52,Kilos
+14,105,gasolina,7200,Litros
+15,106,arma larga,1,Pieza
+16,106,arma corta,1,Pieza
+17,106,cargadores,,
+18,106,cartuchos,,
+19,106,narcóticos,,
+20,106,dinero en efectivo,,
+21,106,vehículos,,
+22,107,armas de fuego,8,Pieza
+23,107,narcóticos,,
+24,107,equipo táctico,,
+25,107,vehículos,,
+26,109,ametralladoras,4,Pieza
+27,109,arma larga,17,Pieza
+28,109,fusil barret,1,Pieza
+29,109,cartuchos,,
+30,109,cargadores,,
+31,109,chaleco balístico,13,Pieza
+32,109,vehículo,7,Pieza
+33,109,fentanilo,1000,Pastillas
+34,110,fentanilo,7,Kilos
+35,110,acetona,35,Litros
+36,110,cartuchos,,
+37,110,cargadores,,
+38,110,básculas,,
+39,110,trituradoras,,
+40,110,cascos balísticos,3,Pieza
+41,111,arma corta,1,Pieza
+42,111,metanfetamina,,
+43,111,marihuana,,
+44,111,motocicleta,1,Pieza
+45,111,arma corta,1,Pieza
+46,111,arma larga,1,Pieza
+47,114,arma larga,1,Pieza
+48,114,fentanilo,46,Kilos
+49,115,metanfetamina,1127,Kilos
+50,115,cocaína,303,Kilos
+51,116,marihuana,935,Kilos
+52,116,armas de fuego,54,Pieza
+53,116,cargador,545,Pieza
+54,116,cartucho,65,Caja
+55,116,"vehículo ""monstruo""",1,Pieza
+56,116,vehículo con blindaje artesanal,1,Pieza
+57,116,vehículo con blindaje de fábrica,2,Pieza
+58,116,vehículo,9,Pieza
+59,116,motocicleta,3,Pieza
+60,117,silenciador,100,Pieza
+61,117,cocaína,375,Kilos
+62,120,bidon de combustible,10,Pieza
+63,120,cocaína,3554.24,Kilos
+64,121,metanfetamina,500,Dosis
+65,121,metanfetamina,6,Bolsas
+66,122,arma corta,2,Pieza
+67,122,cargadores,,
+68,122,equipo de cómputo,,
+69,122,cartucho,480,Pieza
+70,122,marihuana,,
+71,122,teléfono celular,33,Pieza
+72,122,vehículo,1,Pieza
+73,123,arma larga,1,Pieza
+74,123,arma corta,3,Pieza
+75,123,cargadores,,
+76,123,cartuchos,,
+77,123,narcóticos,,
+78,123,vehículo,2,Pieza
+79,125,cocaína,936,Kilos
+80,126,ametralladoras,,
+81,126,arma larga,,
+82,126,arma corta,,
+83,126,vehículo con blindaje artesanal,4,Pieza
+84,126,equipo táctico,,
+85,126,máquina para contar billetes,,
+86,127,marihuana,3275,Kilos
+87,129,arma larga,2,Pieza
+88,129,arma corta,2,Pieza
+89,129,vehículo,1,Pieza
+90,129,dinero en efectivo,,
+91,129,pasaportes,,
+92,129,equipo de radiocomunicación,,
+93,130,narcóticos,,
+94,130,armas de fuego,,
+95,130,cartuchos,,
+96,130,granadas,,
+97,130,artefacto explosivo,1,Pieza
+98,131,precursor de fentanilo,27.4,Kilos
+99,133,cocaína,1710,Kilos
+100,133,combustible,3100,Litros
+101,133,radiobalizas,2,Pieza
+102,134,arma larga,6,Pieza
+103,134,arma corta,1,Pieza
+104,134,metanfetamina,,Dosis
+105,134,chaleco táctico,1,Pieza
+106,134,equipo de radiocomunicación,1,Pieza
+107,134,motocicleta,1,Pieza
+108,134,vehículo,1,Pieza
+109,136,armas de fuego,2,Pieza
+110,136,cocaína,1,Kilos
+111,136,vehículo,1,Pieza
+112,137,vehículo,,
+113,137,armas de fuego,,
+114,137,mercancía robada,,
+115,139,fusil barret,1,Pieza
+116,139,arma larga,4,Pieza
+117,139,lanzagranadas,1,Pieza
+118,139,granadas,2,Pieza
+119,139,cargador,15,Pieza
+120,139,cartucho,420,Pieza
+121,139,chaleco táctico,2,Pieza
+122,139,fentanilo,1000,Pastillas
+123,140,arma larga,2,Pieza
+124,140,cartucho,426,Pieza
+125,140,chaleco táctico,1,Pieza
+126,140,narcóticos,,
+127,142,metanfetamina,142,Kilos
+128,144,metanfetamina,80,Kilos
+129,144,prensadora hidráulica,1,Pieza
+130,144,empacadora al vacío,1,Pieza
+131,144,vehículo,1,Pieza
+132,145,arma larga,2,Pieza
+133,145,arma corta,2,Pieza
+134,145,metanfetamina,,Dosis
+135,145,chaleco táctico,2,Pieza
+136,145,vehículo,1,Pieza
+137,146,cartucho,1000,Pieza
+138,146,marihuana,810,Kilos
+139,146,vehículo,2,Pieza
+140,148,fentanilo,1000,Kilos
+141,150,precursor de fentanilo,16000,Litros
+142,152,fentanilo,1,Kilos
+143,153,fentanilo,2,Bolsas
+144,153,arma de fuego,1,Pieza
+145,153,cargador,1,Pieza
+146,153,cartucho,14,Pieza
+147,153,dinero,"800,000",Pesos Mexicanos
+148,154,arma larga,15,Pieza
+149,154,cartucho,7360,Pieza
+150,154,cargador,300,Pieza
+151,154,artefacto explosivo,66,Pieza
+152,154,vehículo con blindaje artesanal,,
+153,154,equipo táctico,,
+154,154,motocicleta,3,Pieza
+155,156,arma corta,1,Pieza
+156,156,cargadores,,
+157,156,cartuchos,,
+158,156,dosis de droga,,
+159,156,motocicleta,1,Pieza
+160,157,arma larga,2,Pieza
+161,157,granadas,2,Pieza
+162,157,cartucho,888,Pieza
+163,157,cargador,10,Pieza
+164,157,hidrocarburo,1197750,Litros
+165,157,tractocamión,351,Pieza
+166,157,contenedor,12,Pieza
+167,157,bomba de trasvase,2,Pieza
+168,158,cocaína,,Dosis
+169,159,artículos de contrabando,"3,000,000",Pieza
+170,162,metanfetamina,4000,Dosis
+171,162,fentanilo,1000,Pastillas
+172,162,cocaína,500,Dosis
+173,163,químicos para la fabricación de metanfetamina,25000,Kilos
+174,165,arma larga,1,Pieza
+175,165,cargadores,,
+176,165,cartucho,90,Pieza
+177,165,contenedor con hidrocarburo,1,Pieza
+178,165,metanfetamina,4,Kilos
+179,165,vehículo,6,Pieza
+180,166,arma larga,1,Pieza
+181,167,arma corta,1,Pieza
+182,167,cargadores,,
+183,167,cartuchos,,
+184,167,metanfetamina,4,Kilos
+185,171,cocaína,1300,Kilos
+186,171,combustible,900,Litros
+187,171,radiobalizas,1,Pieza
+188,172,arma larga,3,Pieza
+189,172,ametralladoras,2,Pieza
+190,172,arma corta,1,Pieza
+191,172,cartucho,2500,Pieza
+192,172,cocaína,1,Kilos
+193,172,vehículo,1,Pieza
+194,173,fentanilo,"131,501",Pastillas
+195,173,metanfetamina,37,Kilos
+196,175,metanfetamina,560,Kilos
+197,175,fentanilo,30,Kilos
+198,176,cocaína,2000,Kilos
+199,176,combustible,3420,Litros
+200,178,sustancias para la elaboración de drogas sintéticas,65,Litros
+201,179,celulares,56,Pieza
+202,179,dispositivos manos libres,33,Pieza
+203,179,computadora,5,Pieza
+204,180,armas de fuego,,
+205,180,equipo táctico,,
+206,181,arma larga,15,Pieza
+207,181,lanzagranadas,1,Pieza
+208,181,granadas,,
+209,181,droga,,
+210,181,vehículo,3,Pieza
+211,181,vehículo con blindaje artesanal,3,Pieza
+212,182,metanfetamina,420,Kilos
+213,183,arma larga,1,Pieza
+214,183,arma corta,1,Pieza
+215,183,fentanilo,2,Bolsas
+216,183,vehículo,1,Pieza
+217,184,arma larga,5,Pieza
+218,184,arma corta,4,Pieza
+219,184,cargador,18,Pieza
+220,184,artefacto explosivo improvisado,,
+221,184,vehículo,2,Pieza
+222,185,arma corta,2,Pieza
+223,185,fusil barret,2,Pieza
+224,185,arma larga,3,Pieza
+225,185,cargadores,,
+226,185,equipo táctico,,
+227,185,fentanilo,3,Bolsas
+228,185,vehículo,1,Pieza
+229,185,vehículo con blindaje,2,Pieza
+230,186,laboratorio para la elaboración de metanfetaminas,2,Pieza
+231,186,droga,,
+232,186,armas de fuego,,
+233,187,arma de fuego,1,Pieza
+234,187,cargador abastecido,1,Pieza
+235,187,cartucho,5,Pieza
+236,187,drogas,,
+237,188,metanfetamina,4182,Kilos
+238,190,arma larga,4,Pieza
+239,193,campo de adiestramiento,1,Pieza
+240,193,cargadores,,
+241,193,cartucho,1818,Pieza
+242,193,equipos de radiocomunicación,4,Pieza
+243,193,equipo táctico,,
+244,193,precursores químicos,,
+245,194,arma larga,3,Pieza
+246,194,arma corta,1,Pieza
+247,194,cargador,15,Pieza
+248,194,cartucho,258,Pieza
+249,194,hidrocarburo,15000,Litros
+250,194,marihuana,0.1,Kilos
+251,194,vehículo,1,Pieza
+252,194,tractocamión,6,Pieza
+253,194,racers,2,Pieza
+254,194,cuatrimoto,1,Pieza
+255,196,arma larga,6,Pieza
+256,196,arma corta,3,Pieza
+257,196,cargadores,,
+258,196,cartucho,1427,Pieza
+259,196,equipo táctico,,
+260,196,vehículo,2,Pieza
+261,198,arma larga,1,Pieza
+262,198,arma corta,1,Pieza
+263,198,fentanilo,1500,Pastillas
+264,199,metanfetamina,537,Kilos
+265,199,cocaína,60,Kilos
+266,200,precursores químicos,190,Costales
+267,201,cocaína,380,Kilos
+268,203,arma larga,18,Pieza
+269,203,arma corta,5,Pieza
+270,203,cartucho,115,Pieza
+271,203,cargador,22,Pieza
+272,203,aditamentos para armas,,
+273,203,vehículo,1,Pieza
+274,204,fentanilo,6,Kilos
+275,205,arma larga,1,Pieza
+276,205,cargadores,,
+277,205,cartucho,50,Pieza
+278,205,metanfetamina,1,Kilo
+279,205,marihuana,,
+280,205,vehículo,1,Pieza
+281,208,metanfetamina,,
+282,208,armas,3,Pieza
+283,208,cartucho,46,Pieza
+284,208,credenciales,20,Pieza
+285,209,combustible,1380,Litros
+286,209,cocaína,1922,Kilos
+287,210,arma larga,7,Pieza
+288,210,cargador,14,Pieza
+289,210,cartucho,372,Pieza
+290,210,marihuana,25,Kilos
+291,210,vehículo,3,Pieza
+292,211,cocaína,,
+293,211,vehículo,1,Pieza
+294,211,credencial apócrifa,1,Pieza
+295,213,inmueble,10,Pieza
+296,213,armas de fuego,,
+297,213,ametralladoras,,
+298,213,vehículos,,
+299,213,granadas,,
+300,213,lanzagranadas,,
+301,213,droga,,
+302,215,arma larga,2,Pieza
+303,215,cartuchos,,
+304,215,droga,,
+305,215,dólares,,
+306,215,radios,,
+307,215,celulares,,
+308,216,cocaína,324,Kilos
+309,216,vehículo,4,Pieza
+310,216,caja seca de tráiler,1,Pieza
+311,216,motocicleta,1,Pieza
+312,218,armas de fuego,,
+313,218,droga,,
+314,220,droga,,
+315,221,arma larga,3,Pieza
+316,221,arma corta,2,Pieza
+317,221,cartucho,2095,Pieza
+318,221,cargador,19,Pieza
+319,221,miras telescópicas,3,Pieza
+320,221,telescopio,1,Pieza
+321,221,vehículo,1,Pieza
+322,222,metanfetamina,1424,Kilos
+323,222,cocaína,76,Kilos
+324,223,arma corta,1,Pieza
+325,223,droga,,
+326,223,vehículo,1,Pieza
+327,224,arma larga,,
+328,224,arma corta,,
+329,224,cargadores,,
+330,224,cartuchos,,
+331,224,chalecos táctico,,
+332,224,vehículos,,
+333,225,ametralladoras,1,Pieza
+334,225,arma larga,4,Pieza
+335,225,cargador,23,Pieza
+336,225,droga,,
+337,225,equipo táctico,,
+338,225,ponchallantas,,
+339,225,vehículo,3,Pieza
+340,226,pastillas de fentanilo,30,Kilos
+341,226,fentanilo en polvo,2,Kilos
+342,226,vehículo,1,Pieza
+343,227,arma larga,,
+344,227,municiones,,
+345,227,vehículos,,
+346,227,equipo táctico,,
+347,228,metanfetamina líquida,1028.98,Kilos
+348,228,tractocamión con caja refrigerada,1,Pieza
+349,229,ranchos,,
+350,229,armas cortas,,
+351,229,armas largas,,
+352,229,cargadores,,
+353,229,cartuchos,,
+354,229,documentación,,
+355,229,equipos telefónicos,,
+356,230,embarcación menor,1,Pieza
+357,230,motores fuera de borda,3,Pieza
+358,230,cocaína,3500,Kilos
+359,231,lanzacohetes,2,Pieza
+360,231,bazucas,2,Pieza
+361,231,ametralladoras,5,Pieza
+362,231,fusil barret,5,Pieza
+363,231,arma larga,34,Pieza
+364,231,arma corta,8,Pieza
+365,231,granadas,16,Pieza
+366,231,cargador,1000,Pieza
+367,231,vehículo,40,Pieza
+368,231,cocaína,1000,Kilos
+369,231,dinero,"51,000,000",Pesos mexicanos
+370,232,arma larga,1,Pieza
+371,232,arma corta,1,Pieza
+372,232,cartucho,396,Pieza
+373,232,cargadores,,
+374,232,fentanilo,1500,Pastillas
+375,233,fentanilo,26,Kilos
+376,236,fentanilo,42,Kilos
+377,236,heroína,7,Kilos
+378,237,arma larga,1,Pieza
+379,237,fentanilo,"200,000",Pastillas
+380,237,fentanilo en polvo,21,Kilos
+381,237,heroína,7,Kilos
+382,237,chaleco táctico,2,Pieza
+383,237,vehículo,1,Pieza
+384,237,motocicleta,1,Pieza
+385,238,metanfetamina,712,Kilos
+386,239,metanfetamina,102,Kilos
+387,240,metanfetamina,2,Kilos
+388,240,arma larga,1,Pieza
+389,240,cartuchos,,
+390,240,cargadores,,
+391,240,granada de mano,1,Pieza
+392,240,chalecos,1,Pieza
+393,241,cocaína,20,Kilos
+394,241,precursores químicos,,
+395,241,armas,9,Pieza
+396,241,fusil barret,1,Pieza
+397,241,cartuchos,,
+398,241,cargadores,,
+399,241,vehículo,3,Pieza
+400,241,vehículo con blindaje,3,Pieza
+401,252,rifles,4,Pieza
+402,252,pistola de posta,2,Pieza
+403,252,droga,,
+404,253,vehículo,1,Pieza
+405,253,arma larga,1,Pieza
+406,253,arma corta,1,Pieza
+407,253,cargadores,,
+408,253,cartuchos,,
+409,254,heroína,250,Litros
+410,254,metanfetamina,47,Kilos
+411,255,cocaína,4200,Kilos
+412,256,arma corta,1,Pieza
+413,256,cartucho,17,Pieza
+414,256,combustóleo,"60,000",Litros
+415,256,remolque,1,Pieza
+416,256,semirremolque,4,Pieza
+417,256,tractocamión,4,Pieza
+418,256,contenedor de almacenamiento,2,Pieza
+419,256,vehículo,10,Pieza
+420,256,motocicleta,6,Pieza
+421,256,celulares,12,Pieza
+422,256,bomba de trasvase,3,Pieza
+423,256,dinero,"412,500",Pesos mexicanos
+424,256,inmueble,2,Pieza
+425,258,arma larga,5,Pieza
+426,258,arma corta de fabricación artesanal,6,Pieza
+427,258,cartucho,598,Pieza
+428,258,fresadora industrial,1,Pieza
+429,258,torno industrial,1,Pieza
+430,258,receptores metálico,4,Pieza
+431,258,empuñaduras de plástico,4,Pieza
+432,258,cañones,4,Pieza
+433,259,arma larga,1,Pieza
+434,259,arma corta,1,Pieza
+435,259,droga,,
+436,259,laboratorio para la elaboración de meanfetamina,1,Pieza
+437,259,plantíos,2,Pieza
+438,259,vehículo,1,Pieza
+439,262,arma larga,7,Pieza
+440,262,fusil barret,1,Pieza
+441,262,cargador,21,Pieza
+442,262,chaleco táctico,4,Pieza
+443,262,vehículo con blindaje artesanal,2,Pieza
+444,263,ametralladoras,1,Pieza
+445,263,arma larga,6,Pieza
+446,263,aditamento lanzagranadas,2,Pieza
+447,263,cargador,30,Pieza
+448,263,cartucho,1383,Pieza
+449,263,granadas 40 mm,10,Pieza
+450,263,fentanilo,3319,Pastillas
+451,263,metanfetamina,2,Kilo
+452,263,dinero,"17,500",Dólares
+453,263,equipo táctico,,
+454,263,vehículo,1,Pieza
+455,264,arma larga,5,Pieza
+456,264,arma corta,1,Pieza
+457,264,equipo táctico,,
+458,264,ponchallantas,,
+459,264,motocicleta,1,Pieza
+460,264,vehículo,2,Pieza
+461,265,arma corta,3,Pieza
+462,265,cargador,12,Pieza
+463,265,cartucho,343,Pieza
+464,265,droga,,
+465,265,equipo táctico,,
+466,265,vehículo,4,Pieza
+467,265,motocicleta,1,Pieza
+468,266,vehículo,1,Pieza
+469,268,arma larga,1,Pieza
+470,268,cargadores,,
+471,268,cartuchos,,
+472,268,cocaína,1.1,Kilos
+473,268,metanfetamina,,
+474,269,armamento,,
+475,269,cartuchos,,
+476,269,automóviles,,
+477,269,droga,,
+478,271,arma corta,1,Pieza
+479,271,droga,,
+480,274,arma corta,1,Pieza
+481,274,cargadores,,
+482,274,cartuchos,,
+483,275,arma corta,3,Pieza
+484,275,cartucho,466,Pieza
+485,275,animales exóticos,20,Animal
+486,276,metanfetamina,497.2,Kilos
+487,277,droga,,
+488,278,arma larga,1,Pieza
+489,278,arma corta,1,Pieza
+490,278,droga,,
+491,278,vehículo,1,Pieza
+492,280,arma larga,8,Pieza
+493,280,arma corta,4,Pieza
+494,280,lanzagranadas,1,Pieza
+495,280,material para la elaboración de artefactos explosivos,,
+496,280,metanfetamina,1,Kilos
+497,280,cocaína,4,Kilos
+498,280,fentanilo,204,Pastillas
+499,280,vehículo,10,Pieza
+500,280,cuatrimoto,1,Pieza
+501,280,motocicleta,2,Pieza
+502,282,arma larga,2,Pieza
+503,282,arma corta,1,Pieza
+504,282,cargador,3,Pieza
+505,282,cartucho,44,Pieza
+506,282,cocaína,2,Kilos
+507,282,metanfetamina,,
+508,284,cocaína,1364,Kilos
+509,285,arma larga,3,Pieza
+510,285,arma corta,2,Pieza
+511,285,droga,,
+512,285,vehículo,2,Pieza
+513,285,motocicletas,2,Pieza
+514,286,vehículo,3,Pieza
+515,286,cocaína,76.28,Kilos
+516,286,fentanilo,"3,328",Kilos
+517,286,fentanilo,"23,000",Pastillas
+518,287,metanfetamina,300,Kilos
+519,287,tractocamión con caja refrigerada,1,Pieza
+520,288,arma larga,4,Pieza
+521,288,cargador,35,Pieza
+522,288,cartucho,246,Pieza
+523,288,chaleco táctico,2,Pieza
+524,288,cascos tácticos,2,Pieza
+525,288,vehículo,1,Pieza
+526,289,vehículo con blindaje artesanal,6,Pieza
+527,289,arma larga,8,Pieza
+528,289,cargador,133,Pieza
+529,289,cartucho,3610,Pieza
+530,289,cascos balísticos,3,Pieza
+531,289,fusil barret,1,Pieza
+532,289,ametralladoras,3,Pieza
+533,289,arma corta,4,Pieza
+534,289,granada de mano,1,Pieza
+535,290,armas de fuego,,
+536,290,vehículos,,
+537,290,equipo táctico,,
+538,291,arma larga,1,Pieza
+539,291,cartucho,30,Pieza
+540,291,cargador,2,Pieza
+541,291,dinero,"2,000",Dólares
+542,291,celulares,5,Pieza
+543,292,arma corta,3,Pieza
+544,292,arma larga,3,Pieza
+545,292,cargador,6,Pieza
+546,292,cartucho útil,138,Pieza
+547,292,vehículo,1,Pieza
+548,294,arma larga,1,Pieza
+549,294,arma corta,3,Pieza
+550,294,cartucho,39,Pieza
+551,294,uniformes de la gn,,
+552,294,equipos de radiocomunicación,4,Pieza
+553,294,ponchallantas,,
+554,294,vehículo,2,Pieza
+555,296,clorhidrato de cocaína,1285,Kilos
+556,297,arma larga,2,Pieza
+557,297,cargador,4,Pieza
+558,297,cartucho,58,Pieza
+559,297,cocaína,1,Kilos
+560,297,metanfetamina,"1,000",Dosis
+561,297,marihuana,1,Bolsa
+562,297,vehículo,1,Pieza
+563,298,réplicas de armas largas,7,Pieza
+564,298,cargadores,,
+565,298,cartuchos,,
+566,298,artefacto explosivo,41,Pieza
+567,298,caja con explosivos,1,Pieza
+568,298,cubeta con pólvora negra,1,Pieza
+569,298,placas balísticas,13,Pieza
+570,298,cascos balísticos,2,Pieza
+571,298,chaleco táctico,1,Pieza
+572,298,vehículo,4,Pieza
+573,299,líquido derivado del petróleo,"3,000,000",Litros
+574,299,vehículo,18,Pieza
+575,299,maquinaria,3,Pieza
+576,299,contenedor,"3,900",Pieza
+577,300,arma larga,3,Pieza
+578,300,cargador,15,Pieza
+579,300,cartucho,515,Pieza
+580,300,vehículo,13,Pieza
+581,300,arma corta,3,Pieza
+582,301,arma larga,1,Pieza
+583,301,arma corta,2,Pieza
+584,301,cargador,4,Pieza
+585,301,cartucho,82,Pieza
+586,301,granada de fragmentación,1,Pieza
+587,301,metanfetamina,5482,Dosis
+588,301,cocaína,2239,Dosis
+589,301,marihuana,1441,Dosis
+590,301,chaleco balístico,3,Pieza
+591,302,arma corta,1,Pieza
+592,302,motocicleta,1,Pieza
+593,303,droga,15,Kilos
+594,303,pastillas,500,Pieza
+595,303,armas de fuego,,
+596,303,cargadores,,
+597,303,vehículo,2,Pieza
+598,303,cartuchos,,
+599,304,armas de fuego,64,Pieza
+600,304,cartucho útil,"3,500",Pieza
+601,304,cargador,115,Pieza
+602,304,vehículo,3,Pieza
+603,304,inmueble,2,Pieza
+604,305,cocaína,698,Kilos
+605,306,arma larga,2,Pieza
+606,306,arma corta,3,Pieza
+607,306,cartucho,400,Pieza
+608,306,cocaína,3,Kilos
+609,306,metanfetamina,4,Kilos
+610,306,marihuana,,
+611,306,dinero,"800,000",Pesos mexicanos
+612,306,vehículo,12,Pieza
+613,307,fusil barret,1,Pieza
+614,307,arma larga,5,Pieza
+615,307,arma corta,1,Pieza
+616,307,cargador,28,Pieza
+617,307,cartucho,1170,Pieza
+618,307,granadas,2,Pieza
+619,307,vehículo con blindaje,2,Pieza
+620,308,arma larga,3,Pieza
+621,308,cargador,3,Pieza
+622,308,cartucho,120,Pieza
+623,308,vehículo,1,Pieza
+624,309,arma corta,2,Pieza
+625,309,celulares,5,Pieza
+626,310,cocaína,"1,113.00",Kilos
+627,311,arma larga,1,Pieza
+628,311,cocaína,2,Kilos
+629,311,cocaína,100,Dosis
+630,313,arma larga,1,Pieza
+631,313,arma corta,2,Pieza
+632,313,vehículo con reporte de robo,1,Pieza
+633,313,droga,,
+634,314,arma larga,3,Pieza
+635,314,arma corta,1,Pieza
+636,314,cartuchos,,
+637,314,droga,,
+638,314,vehículo,3,Pieza
+639,314,identificaciones apócrifas,3,Pieza
+640,314,prendas de la fiscalía del estado,6,Pieza
+641,314,relojes de alta gama,30,Pieza
+642,315,túnel de aproximadamente 600 metros de longitud,1,Pieza
+643,316,metanfetamina,322,Kilos
+644,316,metanfetamina,240,Kilos
+645,317,fentanilo,"110,000",Pastillas
+646,318,armas,200,Pieza
+647,318,túnel de 8mts de profundidad y 400 mts de largo,1,Pieza
+648,319,hidrocarburo,"1,200,000",Litros
+649,319,pipas,,
+650,319,contenedores,,
+651,320,crudo,"500,000",Litros
+652,321,metanfetamina,397,Kilos
+653,322,arma corta,2,Pieza
+654,322,cargador,3,Pieza
+655,322,cartucho,35,Pieza
+656,322,droga,,
+657,322,dispositivos gps,4,Pieza
+658,322,vehículo,1,Pieza
+659,323,metanfetamina,"1,100",Kilos
+660,324,cocaína,428,Kilos
+661,325,cocaína,"3,500",Kilos
+662,326,arma corta,6,Pieza
+663,326,cartuchos,,
+664,326,droga,,
+665,326,vehículo,5,Pieza
+666,326,cargadores,,
+667,326,dinero en efectivo,,
+668,327,arma corta,2,Pieza
+669,327,cargadores,,
+670,327,vehículo,1,Pieza
+671,328,arma larga,3,Pieza
+672,328,arma corta,1,Pieza
+673,328,cargadores,,
+674,328,marihuana,20,Kilos
+675,328,dinero en efectivo,,
+676,328,vehículo,5,Pieza
+677,328,motocicletas,3,Pieza
+678,329,vehículos,,
+679,329,droga,,
+680,329,aparatos electrónicos,,
+681,330,armas de fuego,10,Pieza
+682,330,cargador,42,Pieza
+683,330,cartuchos,,
+684,330,diferentes sustancias,60,Kilo
+685,330,diferentes sustancias,79,Litros
+686,330,armas de fuego,10,Pieza
+687,330,fusil barret,1,Pieza
+688,330,ametralladoras,1,Pieza
+689,330,granadas,2,Pieza
+690,330,artefacto explosivo,12,Pieza
+691,330,cargador,69,Pieza
+692,330,cartucho,"2,000",Pieza
+693,330,vehículo,1,Pieza
+694,330,vehículo con blindaje artesanal,1,Pieza
+695,330,arma larga,9,Pieza
+696,330,cargador,63,Pieza
+697,330,cartucho,"3,000",Pieza
+698,330,camionetas,1,Pieza
+699,330,camionetas blindadas,3,Pieza
+700,331,fusil barret,1,Pieza
+701,331,ametralladoras,1,Pieza
+702,331,arma larga,14,Pieza
+703,331,arma corta,3,Pieza
+704,331,aditamento lanzagranadas,2,Pieza
+705,331,cargador,61,Pieza
+706,331,cartucho,"2,402",Pieza
+707,331,chalecos tácticos,13,Pieza
+708,331,vehículo,4,Pieza
+709,332,fusil barret,1,Pieza
+710,332,arma larga,7,Pieza
+711,332,cargador,8,Pieza
+712,332,cartuchos,,
+713,332,chaleco balístico,5,Pieza
+714,332,artefactos explosivos improvisados,4,Pieza
+715,332,vehículo,1,Pieza
+716,333,arma larga,14,Pieza
+717,333,tubo lanzagranadas,1,Pieza
+718,333,cartuchos útiles de diferentes calibres,"6,527",Pieza
+719,333,cargador,31,Pieza
+720,333,artefactos explosivos improvisados,35,Pieza
+721,333,vehículo,6,Pieza
+722,333,vehículo con blindaje,3,Pieza
+723,333,equipo táctico,,
+724,334,diésel,"393,946",Litros
+725,334,tractocamión,2,Pieza
+726,334,semirremolque,2,Pieza
+727,334,contenedores de almacenamiento móvil,2,Pieza
+728,335,hidrocarburo,"880,000",Litros
+729,335,vehículo,7,Pieza
+730,335,montacargas,2,Pieza
+731,336,armas de fuego,36,Pieza
+732,336,vehículo,48,Pieza
+733,336,tractocamión,21,Pieza
+734,336,contenedores tipo tanque y autotanque,14,Pieza
+735,336,animales exóticos,,
+736,336,dinero,"16,000,000",Pesos mexicanos
+737,337,hidrocarburo,"2,000,000",Litros
+738,337,pipas,20,Pieza
+739,337,bombas,7,Pieza
+740,337,tractocamiones,,
+741,337,contenedores,,
+742,338,ferrotanques,129,Pieza
+743,338,hidrocarburo,"15,400,000",Litros
+744,339,arma larga,1,Pieza
+745,339,arma corta,3,Pieza
+746,339,aditamento lanzagranadas,1,Pieza
+747,339,cargador,14,Pieza
+748,339,cartucho,180,Pieza
+749,339,cocaína,1,Kilo
+750,339,cocaína,504,Dosis
+751,339,celulares,7,Pieza
+752,339,ipad,1,Pieza
+753,339,dron,1,Pieza
+754,339,vehículo,1,Pieza
+755,341,arma larga,21,Pieza
+756,341,arma corta,1,Pieza
+757,341,cargador,13,Pieza
+758,341,cartucho,910,Pieza
+759,341,fentanilo,"10,183",Pastillas
+760,341,armas,2,Pieza
+761,341,cartucho,80,Pieza
+762,341,cargador,80,Pieza
+763,342,armamento,,
+764,342,chalecos tácticos,,
+765,342,droga,,
+766,343,goma de opio,21,Kilo
+767,343,tractocamión,1,Pieza
+768,343,fentanilo,31,Kilos
+769,344,fentanilo,25,Kilos
+770,344,metanfetamina,251,Kilos
+771,344,cocaína,2,Kilos
+772,344,marihuana,1,Kilo
+773,344,vehículos,,
+774,344,equipo táctico,,
+775,344,precursores químicos,,
+776,344,arma larga,23,Pieza
+777,344,cargador,59,Pieza
+778,344,cartucho,"2,000",Pieza
+779,344,pastillas de fentanilo,50,Kilos
+780,344,fentanilo en polvo,28,Kilos
+781,344,polvo blanco,54,Kilos
+782,344,artefactos explosivos improvisados,151,Pieza
+783,344,garrafones con 20kg de explosivo anfo.,3,Pieza
+784,345,armas de fuego,,
+785,345,narcóticos,,
+786,345,vehículos,,
+787,346,tractocamión,39,Pieza
+788,346,contenedor,57,Pieza
+789,346,autotanques,42,Pieza
+790,346,carrotanques,65,Pieza
+791,346,hidrocarburo,"8,000,000",Litros
+792,346,cocaína,559,Kilos
+793,350,tarjeta bancaria,1,Pieza
+794,350,arma larga,1,Pieza
+795,350,droga,,
+796,350,cartuchos,,
+797,350,cargadores,,
+798,350,vehículos,,
+799,352,armas,,
+800,352,droga,,
+801,352,cargadores,,
+802,352,cartuchos,,
+803,352,vehículos,,
+804,352,numerario,,
+805,353,metanfetamina,608,Kilos
+806,354,armas de fuego,,
+807,354,cartuchos,,
+808,354,droga,,
+809,354,inmueble,11,Pieza
+810,354,predios,3,Pieza
+811,354,vehículo,1,Pieza
+812,354,arma corta,1,Pieza
+813,354,armas de fabricación artesanal,2,Pieza
+814,354,cargadores,,
+815,354,cartucho,60,Pieza
+816,354,marihuana,,
+817,354,teléfono,41,Pieza
+818,354,chaleco táctico,1,Pieza
+819,354,computadora,1,Pieza
+820,354,arma corta,1,Pieza
+821,354,cartucho,18,Pieza
+822,354,vehículo,1,Pieza
+823,355,droga,,
+824,355,vehículo,1,Pieza
+825,355,motocicletas,1,Pieza
+826,356,fusil barret,1,Pieza
+827,356,"ametralladora browning cal. .30""",1,Pieza
+828,356,arma larga,14,Pieza
+829,356,lanzacohetes rpg,1,Pieza
+830,356,cargador,55,Pieza
+831,356,cartucho,460,Pieza
+832,356,drogas,,
+833,356,chaleco táctico,,
+834,356,motocicletas,1,Pieza
+835,356,vehículo con reporte de robo,1,Pieza
+836,357,droga,,
+837,357,armas,,
+838,357,cartuchos útiles,,
+839,357,vehículo,,
+840,357,teléfonos celulares,,
+841,357,dinero en efectivo,,
+842,357,arma larga,1,Pieza
+843,357,cartuchos,,
+844,357,droga,,
+845,357,arma larga,5,Pieza
+846,357,cargador,7,Pieza
+847,357,cartucho,55,Pieza
+848,357,chalecos tácticos,6,Pieza
+849,357,droga,,
+850,357,vehículo,1,Pieza
+851,358,arma larga,2,Pieza
+852,358,arma corta,1,Pieza
+853,358,cargador,3,Pieza
+854,358,cartucho útil,51,Pieza
+855,358,fentanilo,0.0502,Kilos
+856,358,marihuana,1.57,Kilos
+857,358,metanfetamina,1.5,Kilos
+858,358,metanfetamina,80,Dosis
+859,358,básculas,4,Pieza
+860,358,vehículo,1,Pieza
+861,363,"rollos de poliuretano procedentes de china, impregnados con clorhidrato de fentanilo",74,Pieza
+862,365,arma corta,21,Pieza
+863,365,arma larga,4,Pieza
+864,365,cargadores,,
+865,365,cartuchos,,
+866,365,granadas de mano,5,Pieza
+867,365,chalecos tácticos,152,Pieza
+868,365,vehículo,4,Pieza
+869,365,motocicletas,,
+870,366,cocaína,"1,500",Kilos
+871,367,arma larga,1,Pieza
+872,367,metanfetamina,1,Kilos
+873,367,metanfetamina,500,Dosis
+874,367,celulares,4,Pieza
+875,367,vehículo con blindaje de agencia,1,Pieza
+876,368,arma larga,2,Pieza
+877,368,arma corta,2,Pieza
+878,368,cargador,5,Pieza
+879,368,cartucho,71,Pieza
+880,368,droga,,
+881,368,vehículo,2,Pieza
+882,369,precursores químicos,"260,780",Litros
+883,369,precursores químicos,"101,119",Kilos
+884,369,reactores de síntesis orgánica,2,Pieza
+885,369,destiladores,4,Pieza
+886,369,centrifugadora,1,Pieza
+887,369,remolques de caja seca,2,Pieza
+888,369,montacargas,4,Pieza
+889,369,vehículo,2,Pieza
+890,370,arma larga,1,Pieza
+891,370,cargador,1,Pieza
+892,370,vehículo con reporte de robo,1,Pieza
+893,371,arma larga,1,Pieza
+894,371,cartuchos,,
+895,371,dinero en efectivo,,
+896,372,pipas,3,Pieza
+897,372,depósitos,3,Pieza
+898,372,combustible,"158,000",Pieza
+899,372,motocicletas,2,Pieza
+900,372,arma corta,6,Pieza
+901,372,cargador,6,Pieza
+902,372,cartucho,53,Pieza
+903,372,hidrocarburo,"277,930",Litros
+904,372,tractocamión,5,Pieza
+905,372,depósitos frac tank,5,Pieza
+906,372,remolque cisterna,3,Pieza
+907,372,autotanques,1,Pieza
+908,372,bombas,2,Pieza
+909,372,vehículo,3,Pieza
+910,372,motocicletas,1,Pieza
+911,375,arma corta,2,Pieza
+912,375,vehículo,3,Pieza
+913,375,celulares,13,Pieza
+914,375,radios de comunicación,8,Pieza
+915,375,módems,2,Pieza
+916,375,dispositivos de almacenamiento masivo,2,Pieza
+917,375,audífonos inalámbricos,6,Pieza
+918,375,bocinas,4,Pieza
+919,375,chips,4,Pieza
+920,375,celulares,35,Pieza
+921,375,cargadores para teléfonos,16,Pieza
+922,377,fentanilo en pastillas,2,Kilos
+923,377,cocaína,1,Kilos
+924,377,arma larga,4,Pieza
+925,377,arma corta,4,Pieza
+926,377,cargador,11,Pieza
+927,377,cartucho,404,Pieza
+928,377,silenciador,1,Pieza
+929,377,vehículo,1,Pieza
+930,378,armas de fabricación artesanal,3,Pieza
+931,378,droga,,
+932,378,arma larga,1,Pieza
+933,378,arma corta,1,Pieza
+934,378,cargador,2,Pieza
+935,378,cartucho,14,Pieza
+936,378,droga,,
+937,379,arma corta,1,Pieza
+938,380,metanfetamina,395,Kilos
+939,382,"ametralladora browning cal. .50""",1,Pieza
+940,382,fusil barret,1,Pieza
+941,382,arma larga,30,Pieza
+942,382,arma corta,5,Pieza
+943,382,cargador,59,Pieza
+944,382,cartucho,100,Pieza
+945,382,metanfetamina,150,Kilos
+946,382,metanfetamina líquida,80,Litros
+947,382,arma larga,8,Pieza
+948,382,cargador,30,Pieza
+949,382,cartucho,"2,050",Pieza
+950,382,cintas metálicas eslabonadas,6,Pieza
+951,382,chalecos tácticos,8,Pieza
+952,382,placas balísticas,16,Pieza
+953,382,vehículo,4,Pieza
+954,383,arma larga,10,Pieza
+955,383,arma corta,4,Pieza
+956,383,cargador,40,Pieza
+957,383,cartuchos,,
+958,383,ponchallantas,,
+959,383,chaleco balístico,1,Pieza
+960,383,motocicletas,2,Pieza
+961,383,vehículo,2,Pieza
+962,383,arma larga,2,Pieza
+963,383,arma corta,1,Pieza
+964,383,cargador,22,Pieza
+965,383,cartucho,543,Pieza
+966,383,vehículo,2,Pieza
+967,384,hidrocarburo,"441,400",Litros
+968,384,tractocamión,21,Pieza
+969,384,vehículo,7,Pieza
+970,384,autotanques,3,Pieza
+971,384,montacargas,1,Pieza
+972,384,bomba de trasvase,15,Pieza
+973,384,contenedor,281,Pieza
+974,384,cisterna,8,Pieza
+975,388,tractocamión,1,Pieza
+976,388,metanfetamina,"1,200",Kilos
+977,388,fentanilo,"1,000",Pastillas
+978,389,arma larga,8,Pieza
+979,389,aditamento lanzagranadas,1,Pieza
+980,389,cargador,13,Pieza
+981,389,cartucho,325,Pieza
+982,389,granada de fragmentación,1,Pieza
+983,389,granada de humo,2,Pieza
+984,389,chaleco táctico,7,Pieza
+985,389,placas balísticas,14,Pieza
+986,389,vehículo,2,Pieza
+987,389,droga,,
+988,391,arma larga,1,Pieza
+989,391,cargador,2,Pieza
+990,391,cartucho,5,Pieza
+991,391,metanfetamina,37,Dosis
+992,391,vehículo,1,Pieza
+993,392,combustible,"1,980",Litros
+994,392,cocaína,"1,610",Kilos
+995,392,radiobalizas,3,Pieza
+996,393,fentanilo,17,Kilos
+997,394,metanfetamina,"1,000",Kilos
+998,394,fentanilo,15,Kilos
+999,395,metanfetamina,250,Kilos
+1000,395,fentanilo,5,Kilos
+1001,396,tractocamión,3,Pieza
+1002,396,hidrocarburo,"155,000",Litros
+1003,397,vehículo con material ferroso,4,Pieza
+1004,398,hidrocarburo,"315,000",Litros
+1005,398,autotanques,5,Pieza
+1006,398,contenedor,4,Pieza
+1007,398,semirremolque,1,Pieza
+1008,399,hidrocarburo,"315,000",Litros
+1009,399,autotanques,5,Pieza
+1010,399,contenedor,4,Pieza
+1011,399,semirremolque,1,Pieza
+1012,400,arma larga,2,Pieza
+1013,400,arma corta,1,Pieza
+1014,400,cargador,3,Pieza
+1015,400,cartucho,27,Pieza
+1016,400,chalecos tácticos,3,Pieza
+1017,400,ponchallantas,,
+1018,401,vehículo,2,Pieza
+1019,401,motocicletas,2,Pieza
+1020,401,cartuchos,,
+1021,401,celulares,20,Pieza
+1022,401,dinero en efectivo,,
+1023,401,droga,,
+1024,402,vehículo,1,Pieza
+1025,402,cartuchos,,
+1026,402,drogas,,
+1027,404,vehículo con reporte de robo,1,Pieza

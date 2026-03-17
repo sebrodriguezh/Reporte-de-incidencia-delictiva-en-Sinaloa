@@ -1,0 +1,305 @@
+OperativoID,Fecha,Lugar_Ciudad,Lugar_Estado,Delito,Valor_Asegurado_MXN,Fuente,Conferencia_Matutina
+101,2024-10-23,Tijuana,Baja California,Tráfico de fentanilo,71000000,"SEDENA, Policía Estatal",1
+102,2024-10-01,Dolores Hidalgo,Guanajuato,Detención de Objetivos Prioritarios,677000,"SEDENA, Guardia Nacional, Fiscalía General de la República, Centro Nacional de Inteligencia",1
+103,2024-10-23,Coyuca de Benítez,Guerrero,Portación de armas de fuego de uso exclusivo del ejército,,"SEMAR, Guardia Nacional, SSPC",1
+104,2024-10-08,Zapopan,Jalisco,Detención de Objetivos Prioritarios,,"SEMAR, Fiscalía General de la República, Interpol",1
+105,2024-10-17,Lázaro Cárdenas,Michoacán,,639734761.2,SEMAR,1
+106,2024-10-16,Sabinas Hidalgo,Nuevo León,Detención de Objetivos Prioritarios,,"SEDENA, Guardia Nacional, Policía Estatal, FGE, Centro Nacional de Inteligencia",1
+107,2024-10-02,"Ciénega de Flores, General Escobedo",Nuevo León,Detención de Objetivos Prioritarios,,"SEDENA, Guardia Nacional, Policía Estatal, Centro Nacional de Inteligencia",1
+108,2024-10-24,Cancún,Quintana Roo,Cumplimiento de orden de aprehensión por homicidio,,"SSPC, FGE ",1
+109,2024-10-22,Culiacán,Sinaloa,Detención de Objetivos Prioritarios,,"SEDENA, Centro Nacional de Inteligencia",1
+110,2024-10-10,Culiacán,Sinaloa,Cateo,,Fiscalía General de la República,1
+111,2024-10-18,Ciudad Obregón,Sonora,Detención de Objetivos Prioritarios,,"SEMAR, AMIC",1
+112,2024-10-06,General Plutarco Elías Calles,Sonora,Detención de Objetivos Prioritarios,,"SEDENA, Guardia Nacional, FGE, Centro Nacional de Inteligencia",1
+113,2024-10-31,Cuajimalpa,Ciudad de México,Distribución internacional de droga y lavado de dinero,,"Fiscalía General de la República, SSCP, SEDENA, SEMAR",2
+114,2024-10-31,Tijuana,Baja California,Aseguramiento de fentanilo,130600000,"SEDENA, SSPE",2
+115,,Tijuana,Baja California,Tráfico de drogas,405000000,,2
+116,2024-11-11,Tuxtla Gutiérrez,Chiapas,Aseguramiento de drogas y armas,,"Centro Nacional de Inteligencia, SEDENA, CERFI Sureste",2
+117,2024-10-28,Venustiano Carranza,Ciudad de México,Decomiso de drogas y armas,84064080,"SEMAR, Aduana",2
+118,2024-11-08,Toluca,Estado de México,"Cateos, detenciones, aseguramiento de drogas",,"Guardia Nacional, FGE",2
+119,2024-11-09,"Tenancingo de Degollado, Cuernavaca","Estado de México, Morelos",Detención de Objetivos Prioritarios,,"SEDENA, SSCP, FGR, Centro Nacional de Inteligencia",2
+120,2024-11-03,Acapulco,Guerrero,Detención y aseguramiento de droga,812014998.8,"SEMAR, Aduana",2
+121,2024-11-11,Guadalajara,Jalisco,Detención de Objetivos Prioritarios,,"SEMAR, SEDENA, GN, Centro Nacional de Inteligencia",2
+122,2024-10-30,"Morelia, Pátzcuaro, Uruapan, Boca del Río",Veracruz,"Trasiego de droga hacia EEUU, Australia y Europa",,"SEDENA, Guardia Nacional, Fiscalía General de la República, Centro Nacional de Inteligencia",2
+123,2024-11-07,Monterrey,Nuevo León,Detención y aseguramiento de droga,40008000,"SEDENA, Guardia Nacional, Fiscalía General de la República, Fuerza Civil",2
+124,2024-11-03,Culiacán,Sinaloa,Detenido generador de violencia,,SEDENA,2
+125,2024-10-28,San Luis Río Colorado,Sonora,Detención y decomiso de drogas,224600000,"SEDENA, GN",2
+126,,Altar,Sonora,,,"SEDENA, FGE",2
+127,2024-11-07,Veracruz,Veracruz,Aseguramiento de drogas,,"FGR, SEMAR",2
+128,2024-11-27,Tijuana,Baja California,Detenciones,,"SSPC, SEDENA, SEMAR, FGR, FGE",3
+129,2024-11-28,Tapachula,Chiapas,Detenciones,,"SEDENA, SEMAR, FGR, SSPC",3
+130,2024-11-28,"Coyoacán, Iztacalco, Iztapalapa, Tlalpan",Ciudad de México,Aseguramiento de drogas,,"SEDENA, SEMAR, FGR, SSPC, SSC CDMX, FGJCDMX",3
+131,2024-11-20,Toluca,Estado de México,Aseguramiento de precursores químicos,,"Defensa, Aduana",3
+132,2024-11-22,"Tejupilco, Jilotzingo, Ixtapaluca, Amanalco, Tonatico, Texcaltitlán, Naucalpan, Chicoloapan",Estado de México,Detención de servidores públicos por presuntos vínculos con la delincuencia organizada,,"SSCP, SEDENA, SEMAR, FGR, FGE, CNI, SSEDOMEX",3
+133,2024-11-21,Acapulco,Guerrero,Cateo y detenciones,390920962.5,SEMAR,3
+134,2024-11-21,Tepecoacuilco,Guerrero,Cateo y detenciones,,"SEDENA, Policía Estatal, Fiscalía Estatal",3
+135,2024-11-14,Metlatoyuca,Puebla,Detención generador de violencia,,"SSPC, CNI, DEFENSA, FGR, SEMAR",3
+136,2024-11-13,Santiago de Querétaro,Querétaro,Detención generador de violencia,,"SSPC, CNI, SEMAR",3
+137,2024-12-01,,"Querétaro, Guanajuato",Cateos y detención de generador de violencia,,"FGR, SEDENA, GN",3
+138,2024-11-14,Culiacán,Sinaloa,Detención generador de violencia,,"SEDENA, SEMAR, FGR, SSPC",3
+139,2024-11-29,Culiacán,Sinaloa,Detención generadores de violencia,,SEDENA,3
+140,2024-11-22,Ciudad Obregón,Sonora,Detención y aseguramiento de drogas,,"SEDENA, SEMAR, FGR",3
+141,2024-12-14,,"Ciudad de México, Estado de México, Nayarit",Tráfico de personas y falsificación de documentos,,"SSPC, CNI, FGR, SEDENA, INM",4
+142,2024-12-13,Manzanillo,Colima,Aseguramiento de metanfetamina,30880143.51,"FGR, Aduana, SEMAR",4
+143,2024-12-02,Acapulco,Guerrero,Cumplimiento de orden de aprehensión,,"FGE, SEDENA, Policía Estatal",4
+144,2024-12-11,Morelia,Michoacán,Cumplimiento de orden de aprehensión,,"SEDENA, FGR",4
+145,2024-12-02,Linares,Nuevo León,Detenciones,,"SEDENA, CNI, Fiscalía Estatal, Policía Estatal",4
+146,2024-12-08,Apodaca,Nuevo León,Detención y aseguramiento de drogas,,"SEDENA, Fiscalía Estatal, Policía Estatal",4
+147,2024-12-03,Guasave,Sinaloa,Detención de objetivos prioritarios y aseguramiento de fentanilo,,"SSPC, SEMAR, SEDENA, FGR",4
+148,2024-12-03,Ahome,Sinaloa,Detención de objetivos prioritarios y aseguramiento de fentanilo,,"SSPC, SEMAR, SEDENA, FGR",4
+149,2024-12-09,Culiacán,Sinaloa,Cumplimiento de orden de aprehensión,,"CNI, SEDENA, SEMAR, FGR",4
+150,,Culiacán,Sinaloa,,,"CNI, SEDENA, SEMAR, FGR",4
+151,2024-12-15,Culiacán,Sinaloa,Detención,,"SEDENA, SSCP, FGR, Centro Nacional de Inteligencia",4
+152,2024-12-05,Los Mochis,Sinaloa,Detención de operador,,"SSPC, SEDENA, SEMAR, FGR",4
+153,2024-12-15,Badiraguato,Sinaloa,Detención de objetivo prioritario,,"SEDENA, Policía Ministerial Militar, SSPC",4
+154,,,Sonora,,,SEMAR,4
+155,2024-12-11,Nogales,Sonora,Cumplimiento de orden de aprehensión,,"SEDENA, FGR",4
+156,2024-12-09,Centro,Tabasco,Detención,,"SEDENA, GN, Fiscalía del Estado, Policía Estatal",4
+157,2024-12-05,Veracruz,Veracruz,Detenciones,,"SEDENA, GN, FGR",4
+158,2024-12-16,Mexicali,Baja California,Detención generador de violencia,,"SEDENA, PE",5
+159,2024-12-26,Ensenada,Baja California,Cateo y decomiso,320000000,"SEDENA, SEMAR, GN",5
+160,2024-12-23,Tuxtla Gutiérrez,Chiapas,Detención de servidores públicos,,"Fiscalía Estatal, SSPC",5
+161,2024-12-23,Benemérito de las Américas,Chiapas,Detención por narcotráfico transnacional,,"SEDENA, FGR, INM",5
+162,2025-01-06,"Tlalpan, Cuauhtémoc, Álvaro Obregón",Ciudad de México,Detenciones y aseguramiento de droga,1700000,"SEDENA, FGR, SSPC, SSCCDMX",5
+163,,,Colima,,,SEMAR,5
+164,2024-12-23,Santo Tomás de los Plátanos,Estado de México,Detención,,"SEDENA, FGE, Policía Estatal",5
+165,2024-12-20,Santa Cruz de Juventino Rosas,Guanajuato,Detención y aseguramiento de hidrocarburo,,"SEDENA, FGR",5
+166,2024-12-28,Acapulco,Guerrero,Detenciones,,"SEDENA, SEMAR, FGR, SSPC",5
+167,2024-12-30,Acapulco,Guerrero,Detención a servidor público,,SEDENA,5
+168,2025-01-05,Acapulco,Guerrero,Detención a autor material,,"SSPC, SEDENA, SEMAR, FGJ",5
+169,2025-01-07,Acapulco,Guerrero,Detención,,"SEDENA, SEMAR, SSPC, FGR, FGE",5
+170,2024-12-17,Pachuca,Hidalgo,Detención objetivo prioritario,,"SEDENA, SEMAR, SSPC, FGR, Fiscalía de Quintana Roo",5
+171,2024-12-16,Lázaro Cárdenas,Michoacán,Aseguramiento marítimo,296812912.5,SEMAR,5
+172,2024-12-28,Escuinapa,Sinaloa,Detención y aseguramiento de droga,271162,"SEDENA, CNI, FGR, SSPC",5
+173,2024-12-31,Culiacán,Sinaloa,Detención y aseguramiento de droga,65800000,"SEDENA, FGR, SSPC",5
+174,2024-12-16,Xalapa,Veracruz,Cumplimiento de órdenes de aprehensión,,"SEDENA, FGR, AMIC",5
+175,2025-01-16,Tecate,Baja California,"Aseguramiento de metanfetamina, fentanilo, heroína, cocaína",416000000,SEDENA,6
+176,2025-01-16,Cabo San Lucas,Baja California Sur,Detenciones y aseguramiento de cocaína y combustible,561000000,"SEMAR, SEDENA, FGR, SPPC",6
+177,2025-01-15,Venustiano Carranza,Ciudad de México,Cumplimiento de orden de aprehensión,,"SEDENA, SEMAR, SSCP, FGR, Fiscalía de la CDMX, Policía de la CDMX",6
+178,2025-01-10,Manzanillo,Colima,Aseguramiento de precursor químico,,"Aduana, SEMAR",6
+179,2025-01-15,Guadalajara,Jalisco,Detenciones y aseguramientos,,"SEDENA, Fiscalía del Estado, Policía Estatal",6
+180,2025-01-14,Iturbide,Nuevo León,Detenciones generadores de violencia,,"SEDENA, SEMAR, SSPC, FGR, Policía Estatal, CNI",6
+181,2025-01-13,Mazatlán,Sinaloa,Detenciones generadores de violencia,,"SEDENA, SEMAR, SSCP, FGR, Policía Estatal",6
+182,2025-01-15,Culiacán,Sinaloa,Aseguramiento metanfetamina,124800000,,6
+183,2025-01-18,Culiacán,Sinaloa,Detención,,"SEDENA, SEMAR, SSCP, FGR, Policía Estatal",6
+184,2025-01-21,Culiacán,Sinaloa,Detenciones,,SEDENA,6
+185,2025-01-15,Culiacán,Sinaloa,Aseguramiento de fentanilo,,"SEDENA, SEMAR, SSPC, FGR",6
+186,2025-01-26,"Amozoc, Tlaxco","Puebla, Tlaxcala",Detenciones y aseguramiento de dos laboratorios,,"SEMAR, FGR, SEDENA, SSPC",6
+187,2025-01-27,Benito Juárez,Ciudad de México,Detención objetivo prioritario,,"SSPC, SEDENA",6
+188,2025-01-31,Playas de Rosarito,Baja California,Cateo y aseguramiento de metanfetamina,1252000000,"SEDENA, FGR",7
+189,2025-02-01,Chiapa de Corzo,Chiapas,Detención de servidores públicos,,"SEDENA, FGE, Policía Estatal, Secretaría de Seguridad del Pueblo, Fuerza de Reacción Inmediata",7
+190,2025-02-04,Valle de Santiago,Guanajuato,Detenciones,,"SEDENA, SSCP, SSPE",7
+191,2025-01-31,León,Guanajuato,Órdenes de aprehensión,,"SEDENA, SEMAR, FGR, SSCP, SSPE",7
+192,2025-01-28,Acapulco,Guerrero,Orden de aprehensión,,"SEDENA, SSPC, SSPE, FGE",7
+193,2025-01-29,Teuchitlán,Jalisco,Detenciones,,"SEDENA, FGE, SSPC, CNI",7
+194,2025-02-05,Guadalajara,Jalisco,Cateos y órdenes de aprehensión,,"SEDENA, FGE, SSPC",7
+195,2025-02-03,Oaxaca,Oaxaca,Detención,,"SEDENA, FGE, SSPC, CNI",7
+196,2025-01-29,General Escobedo,Nuevo León,Detenciones,,"SEDENA, FGE, SSPC, CNI",7
+197,2025-02-05,Mazatlán,Sinaloa,Detenciones,,"SEDENA, SEMAR, FGR, SSCP, CNI",7
+198,2025-02-03,Nuevo Laredo,Tamaulipas,Detenciones y aseguramientos,,"SEDENA, SEMAR, FGR",7
+199,2025-02-08,Tijuana,Baja California,Aseguramientos,,"AIC, SEDENA",7
+200,2025-02-10,García,Nuevo León,Laboratorio clandestino,,"SEDENA, SEMAR, FGE, SSPC",7
+201,,San Luis Río Colorado,Sonora,,94000000,SEDENA,7
+202,2025-02-08,Culiacán,Sinaloa,Detención,,"SEDENA, SEMAR, FGR, SSPC, CNI",7
+203,2025-02-07,Reynosa,Tamaulipas,Detenciones y aseguramientos,,FGR,7
+204,,Santa Lucía,Estado de México,,48700000,,8
+205,2025-02-21,Dolores Hidalgo,Guanajuato,Detención de generador de violencia,,SEDENA,8
+206,2025-02-12,Zihuatanejo,Guerrero,Detención,,"SEDENA, MARINA, SSCP, FGR",8
+207,2025-02-18,Puerto Vallarta,Jalisco,Detenciones,,"SEDENA, MARINA, SSCP, FGR",8
+208,2025-02-15,Juchitán de Zaragoza,Oaxaca,,,"SEMAR, SSCP, FGE",8
+209,2025-02-19,Costa de Oaxaca,Oaxaca,Detenciones,437590778.2,SEMAR,8
+210,2025-02-11,Pátzcuaro,Michoacán,Detenciones,,"SEDENA,FGE, PE",8
+211,2025-02-14,Ciudad Juárez,Chihuahua,Detención generador de violencia,,"SEDENA,FGE",8
+212,2025-02-13,,Sonora,Cateos y detenciones,,"SEMAR, FGR",8
+213,2025-02-12,"Culiacán, Mazatlán, Rosario",Sinaloa,Detenciones,,"SEDENA, SEMAR, FGR, SSCP",8
+214,2025-02-19,Culiacán,Sinaloa,Detención de operador,,SEDENA,8
+215,2025-02-19,Culiacán,Sinaloa,Detención de jefe de seguridad,,SEDENA,8
+216,2025-03-03,Tapachula,Chiapas,Cateo y aseguramiento de droga,80500000,"SEDENA, Fiscalía General del Estado de chiapas",9
+217,2025-03-06,Lerdo,Durango,Cateo y detenciones,,"SSPC, Semar",9
+218,2025-02-28,Tonaya,Jalisco,Detención de generadores de violencia,1400000,"SEDENA, SEMAR, CNI, FGR",9
+219,2025-02-24,Apatzingán,Michoacán,Detenciones,,"SEDENA, SSCP, CNI, Policía Estatal",9
+220,2025-03-06,Zacatepec de Hidalgo,Hidalgo,Detención,,"SEDENA, SEMAR, FGE",9
+221,2025-02-25,Tijuana,Baja California,Detención generador de violencia,,"SEDENA, Aduanas",9
+222,2025-03-03,Tecate,Baja California,Detenciones y aseguramiento de droga,442500000,SEDENA,9
+223,2025-02-25,China,Nuevo León,Detenciones,,"SEDENA, PE",9
+224,2025-02-28,Culiacán,Sinaloa,Cateo y detención de generadores de violencia,,"SEDENA, SEMAR, FGR, FGE, Secretaría de Seguridad Estatal",9
+225,2025-02-27,Bácum,Sonora,Cateo y detención de generadores de violencia,,"SEDENA, SEMAR, FGE",9
+226,2025-03-04,Huatabampo,Sonora,Detención y aseguramiento,131300000,"SEDENA, SSPC, FGR",9
+227,2025-03-03,San Fernando,Tamaulipas,Detenciones y aseguramientos,,SEMAR,9
+228,2025-03-09,,Tamaulipas,Aseguramiento,302900000,"SEDENA, Aduanas",9
+229,2025-03-06,"Mocorito, Culiacán",Sinaloa,Cateos y detención de generadores de violencia,,"SEDENA, SSPC, FGR, CNI",9
+230,2025-03-19,Cabo San Lucas,Baja California Sur,Aseguramiento marítimo,,SEMAR,10
+231,2025-03-19,"Poncitlán, Zapotlán del Rey",Jalisco,"Cateo, detenciones y aseguramientos",,"SEDENA, FGR, CNI, SSPC",10
+232,2025-03-10,Ixtlán del Río,Nayarit,Cateo y aseguramiento,608766,"SEDENA, FGR",10
+233,2025-03-12,El Marqués,Querétaro,Revisión y aseguramiento de droga,210000000,"SEDENA, Aduanas",10
+234,2025-03-17,Teocelo,Veracruz,Detención objetivo prioritario,,SSPC,10
+235,2025-03-18,"Juriquilla, Querétaro, San Miguel de Allende, Umán","Querétaro, Guanajuato, Yucatán",Detención objetivo prioritario,,"SSPC, SEDENA, SEMAR, CNI",10
+236,2025-03-12,Tecate,Baja California,Detención y aseguramiento,344000000,SEDENA,10
+237,2025-03-14,Mexicali,Baja California,Cateo y aseguramiento,253500000,"SEDENA, FGR",10
+238,2025-03-11,San Fernando,Tamaulipas,Detenciones y aseguramientos,210000000,"SEDENA, FGR",10
+239,2025-03-11,Culiacán,Sinaloa,Detenciones,,"SEDENA, SSPC",10
+240,2025-03-23,Culiacán,Sinaloa,Detenciones,,"SEMAR, FGR",10
+241,2025-03-24,Culiacán,Sinaloa,Cateos y resultados,,"SEDENA, SEMAR, SSPC, FGR",10
+242,2025-03-20,Cuajimalpa,Ciudad de México,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC",10
+243,2025-01-17,Acapulco,Guerrero,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC",5
+244,,,Guerrero,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC",11
+245,2025-02-10,Querétaro,Querétaro,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC",11
+246,,,Guanajuato,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC",11
+247,2025-03-27,,Tabasco,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC, PE",11
+248,2025-03-28,Cárdenas,Tabasco,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC, PE",11
+249,2025-04-03,Cárdenas,Tabasco,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC",11
+250,,,Baja California,Detención de objetivo prioritario,,"SEDENA, SEMAR, FGR, GN, SSPC",11
+251,2024-12-06,Culiacán,Sinaloa,Detención de objetivo prioritario,,"SEDENA, SSPC, SEMAR, FGR, GN",11
+252,2025-04-09,Cintalapa,Chiapas,Cateo y detención,,"SEDENA, FGE, Fuerza de Reacción Imediata Pakal",12
+253,2025-04-21,Villa Corzo,Chiapas,Agresión y aseguramiento,,"SEDENA, FGE, SSPC, Fuerza de Reacción Imediata Pakal",12
+254,2025-04-10,,"Durango, Coahuila",Detención y aseguramiento,,"FGR, SSPC",12
+255,2025-04-21,,Guerrero,Detención y aseguramiento,,"SEDENA, SEMAR, SSPC, FGR",12
+256,2025-04-13,Salamanca,Guanajuato,Detenciones y aseguramientos,,"SEDENA, FGR, SSPC, PEMEX",12
+257,2025-04-11,Matías Romero,Oaxaca,Detención,,SEMAR,12
+258,2025-04-10,Atlixco,Puebla,Detención y aseguramiento,,"SEDENA, FGR",12
+259,2025-04-10,Puebla,"Puebla, Ciudad de México",Cateo y detención,,"SEDENA, SSPC, FGR",12
+260,2025-04-13,Benito Juárez,Quintana Roo,Cateo y detención,,"SEMAR, FGE",12
+261,2025-04-18,Tijuana,Baja California,Detención,,"SEDENA, FGE",12
+262,2025-04-09,Aldama,Chihuahua,Detención y aseguramiento,,"SEDENA, FGE",12
+263,2025-04-09,"Mocorito, Badiraguato",Sinaloa,Detención,,"SEDENA, PE",12
+264,2025-04-15,Culiacán,Sinaloa,Detención,,"SEDENA, SSPC, CNI",12
+265,2025-04-09,"General Plutarco Elías Calles, Nogales, San Luis Río Colorado, Ciudad Obregón",Sonora,Cateo y aseguramiento,,"SEDENA, GN, FGE",12
+266,2025-04-11,Caborca,Sonora,Detención,,"SEMAR, FGR",12
+267,2025-04-19,Hermosillo,Sonora,Orden de aprehensión,,"SEMAR, SSPC",12
+268,2025-04-15,Matamoros,Tamaulipas,Detención,,"SEDENA, FGR",12
+269,2025-04-25,La Paz,Baja California Sur,Detención y aseguramiento,,"SEMAR, CNI, SSE, SSPC",13
+270,2025-04-27,Acapulco,Guerrero,Detención,,"SEMAR, SEDENA, FGE,SSE",13
+271,2025-04-21,Celaya,Guanajuato,"Cateo, detención y aseguramiento",,"SEDENA, FGR, SSPC",13
+272,2025-05-05,Magdalena,Jalisco,Detención y aseguramiento,,"SEDENA, SEMAR, SSPC, FGR",13
+273,2025-04-30,San Juan del Río,Querétaro,Orden de aprehensión,,"Fiscalía EDOMEX, Fiscalía CDMX, SSC-CDMX, SSPC",13
+274,2025-05-04,Cárdenas,Tabasco,Detención y aseguramiento,,"SEDENA, SEMAR, SSPC, FGJ",13
+275,2025-04-26,Tijuana,Baja California,Aseguramiento,,"SEDENA, FGR, SSPC",13
+276,2025-04-22,Janos,Chihuahua,Detención y aseguramiento,143000000,SEDENA,13
+277,2025-04-25,Santa Catarina,Nuevo León,Cateo y detenciones,,"SEDENA, PE",13
+278,2025-04-28,Apodaca,Nuevo León,Detenciones,,"SEDENA, SEMAR, FGR, PE",13
+279,2025-04-23,Nogales,Sonora,Orden de aprehensión,,"SEDENA, FGR, SSPC",13
+280,2025-04-30,Culiacán,Sinaloa,"Cateo, detención y aseguramiento",1300000,"SEDENA, FGR",13
+281,2025-05-05,Culiacán,Sinaloa,Detención,,"SEDENA, SEMAR, SSPC, FGR",13
+282,2025-05-17,Magdalena,Jalisco,Detenciones,,"SEDENA, SSPC, CNI",14
+283,2025-05-17,Huitzontla,Michoacán,Detenciones y aseguramientos,,"SEMAR, SEDENA, FGR, SSPC",14
+284,2025-05-14,,Guerrero,Detención,,SEMAR,14
+285,2025-05-09,"Celaya, Cortazar, San Luis de la Paz, San Miguel de Allende",Guanajuato,Detención y aseguramiento,,"SEDENA, SSPC, PE",14
+286,2025-05-14,Tijuana,Baja California,Detención y aseguramiento,,"SEDENA, Fiscalía Estatal",14
+287,2025-05-16,Carretera Federal San Luis Río Colorado-Mexicali,Baja California,Detención y aseguramiento,,"SEDENA, SSPC, FGR",14
+288,2025-05-09,Dr.González,Nuevo León,Detención y aseguramiento,,"SEDENA, PE",14
+289,2025-05-10,Angostura,Sinaloa,Detención por agresión a la autoridad,,SEDENA,14
+290,2025-05-19,Culiacán,Sinaloa,Detención por agresión a la autoridad,,SEDENA,14
+291,2025-05-10,Nogales,Sonora,Orden de aprehensión y extradición,,"SEDENA, FGR, SSPC",14
+292,2025-05-13,Hermosillo,Sonora,Orden de aprehensión,,SEMAR,14
+293,2025-05-13,Texistepec,Veracruz,Inspección y aseguramiento,,"SEMAR, Secretaría de Seguridad Pública de Veracruz, SEDENA",14
+294,2024-11-12,Poza Rica,Veracruz,Cateo y detenciones,,SEMAR,14
+295,2025-05-22,Acapulco,Guerrero,Detención,,"SEDENA, SSPC",15
+296,2025-05-28,Puerto Vallarta,Jalisco,Aseguramiento marítimo,,SEMAR,15
+297,2025-06-07, Zapotiltic,Jalisco,Detención y aseguramiento,,"SEDENA, CNI, SSPC",15
+298,2025-05-29,Los Reyes,Michoacán,Detención y aseguramientos,,SEDENA,15
+299,2025-05-29,Centro,Tabasco,Cateo y aseguramiento,,"SSPC, FGR, SEDENA, Policía Estatal, Pemex",15
+300,2025-05-22,Centro,Tabasco,Detención y aseguramiento,,"SEDENA, FGR",15
+301,2025-06-07,Comalcalco,Tabasco,Detención y aseguramiento,,"SSPC, SEMAR, SEDENA, PE, Fiscalía del Estado",15
+302,2025-05-29,Texistepec,Veracruz,Detención y aseguramiento,,"SEMAR, SEDENA, GN, Secretaría de Seguridad Ciudadana de Veracruz",15
+303,2025-06-03,Tijuana,Baja California,Detenciones,28600000,"SSPC, FGEBC, SEDENA, SEMAR, FGR",15
+304,2025-06-04,Monterrey,Nuevo León,Cateo y detenciones,,"FGR, SEDENA, SEMAR, SSPC",15
+305,2025-05-23,San Luis Río Colorado,Sonora,Orden de aprehensión y extradición,162000000,"SEDENA,GN",15
+306,2025-06-01,Reynosa,Tamaulipas,Cateo y detención,,"SEDENA, GN, FGR",15
+307,2025-05-19,Navolato,Sinaloa,Detención por agresión a la autoridad,,"SEDENA, GN, Policía Estatal Preventiva",15
+308,2025-05-24,Navolato,Sinaloa,Detención,,"SEDENA, GN, PE",15
+309,2025-05-28,Los Mochis,Sinaloa,Detención,,"SEMAR, FGR",15
+310,2025-06-12,Acapulco,Guerrero,Aseguramiento,263098600,SEMAR,16
+311,2025-06-19,Zapopan,Jalisco,Detención y aseguramiento,480000,"SEDENA, FGR",16
+312,2025-06-12,San Bernardino Tlaxcalancingo,Puebla,Detención,,"SSPC, INM",16
+313,2025-06-21,Centro,Tabasco,Detención,,"SSPC, SEMAR, SEDENA, FGR",16
+314,2025-06-17,Tijuana,Baja California,"Cateo, detención y aseguramiento",,"SEDENA, FGR",16
+315,2025-06-19,Tijuana,Baja California,Cateo y aseguramiento,,"SSPC, FGR, SEDENA, SEMAR",16
+316,2025-06-20,Tijuana,Baja California,"Detención, cateo y aseguramiento",,"SEDENA, SEMAR, FGR, SSPC, Fiscalía Estatal, Secretaría de Seguridad Pública Estatal",16
+317,2025-06-20,Ciudad Juárez,Chihuahua,Detención y aseguramiento,,"FGR, SSPC, SEDENA, SEMAR",16
+318,2025-06-21,Culiacán,Sinaloa,Aseguramiento,,"SEDENA, Secretaría de Seguridad Pública del estado de Sinaloa",16
+319,2025-06-18,Allende,Nuevo León,Cateo y aseguramiento,,"SSPC, SEDENA, SEMAR, FGR, FGE",16
+320,2025-06-18,Coatzacoalcos,Veracruz,Cateo y aseguramiento,,"SENER, SEDENA, SEMAR, FGR, GN, SSPC, PEMEX",16
+321,2025-07-04,Tijuana,Baja California,Aseguramiento,,"SEDENA, Policía Estatal",17
+322,2025-07-04,Tijuana,Baja California,"Cateo, detenciones y aseguramiento",644000,"SSPC, SEDENA, FGR",17
+323,2025-07-03,La Paz,Baja California Sur,Detención y aseguramiento,218000000,SEDENA,17
+324,2025-07-03,Tecomán,Colima,Detención y aseguramiento,96000000,"SEDENA, CENAVI",17
+325,2025-06-26,Acapulco,Guerrero,Aseguramiento,800000000,SEMAR,17
+326,2025-06-26,Tlajomulco,Jalisco,Cateo y detención,,"SEDENA, SSPC, FGR",17
+327,2025-06-25,Apatzingán,Michoacán,Agresiones y aseguramientos,,SEDENA,17
+328,2025-07-06,Ahuacatlán,Nayarit,Detenciones y aseguramientos,676665,"SEDENA, FGR",17
+329,2025-07-01,"Corregidora, Ezequiel del Monte",Querétaro,Cateos y aseguramiento,,"SEDENA, SEMAR, FGR, SSPC, CNI, Fiscalía Estatal, Secretaría de Seguridad de Querétaro, Secretaría de Seguridad de Guanajuato",17
+330,2025-06-25,"Caminaguato, Culiacán",Sinaloa,Aseguramiento,,"SEDENA, SEMAR, SSPC, FGR, Policía Estatal",17
+331,2025-07-04,Navolato,Sinaloa,Detenciones y aseguramiento,,"SEDENA, Policía Estatal",17
+332,2025-07-05,Concordia,Sinaloa,Detenciones y aseguramiento,,SEDENA,17
+333,2025-07-06,Cosalá,Sinaloa,Aseguramiento,,"SEMAR, SSPC",17
+334,2025-06-27,Cunduacán,Tabasco,Aseguramiento,,"SEDENA, FGR, PE",17
+335,2025-06-30,Cunduacán,Tabasco,Aseguramiento,,"SEDENA, FGR, PE",17
+336,2025-06-28,,"Estado de México, Ciudad de México, Querétaro",Detención y aseguramiento,,"SEDENA, SEMAR, FGR, PEMEX, SSPC",17
+337,2025-07-01,Saltillo,Coahuila,Cateo y detención,,"SEDENA, SEMAR, FGR, SSPC, SENER, PEMEX",17
+338,2025-07-04,"Ramos Arizpe, Saltillo",Coahuila,Aseguramiento,,"SEDENA, FGR, FGE",17
+339,2025-07-12,Ciudad Guzmán,Jalisco,Aseguramiento,356000,"SEDENA, FGR",18
+340,2025-07-17,Querétaro,Querétaro,Detención,,"SEDENA, FGR, Fiscalía de Querétaro, Fiscalía de Guerrero",18
+341,,,Chihuahua,,,"SEDENA, FGR, FGE",18
+342,2025-07-09,Monterrey,Nuevo León,Detención y aseguramiento,,"SEDENA, SEMAR, FGR, SSPC, Fiscalía Estatal, Policía Estatal",18
+343,,,Sonora,,,"SEDENA, FGR, Fiscalía Estatal",18
+344,,,Sinaloa,,,"SEDENA, SEMAR, SSPC, CNI, Secretaría de Seguridad de Sinaloa",18
+345,2025-07-19,Culiacán,Sinaloa,Detención y aseguramiento,,"SEDENA, SSPC, CNI, FGR",18
+346,2025-07-17,,"Coahuila, Tamaulipas, San Luis Potosí, Veracruz, Guanajuato, Querétaro, Oaxaca",Huachicol,,"SEDENA, SEMAR, SSPC, FGR",18
+347,2025-07-08,Iguala,Guerrero,Detención,,"SEDENA, GN, SSPC, Fiscalía del Estado, Policía Estatal",18
+348,2025-07-10,León,Guanajuato,Detención,,Policía Vial de León,18
+349,2025-07-08,Pátzcuaro,Michoacán,Detención,,"SEDENA, SEMAR, FGR, SSPC, Secretaría de Seguridad de Michoacán, FGE",18
+350,2025-07-11,Morelia,Michoacán,Detención,,"SEDENA, SEMAR, SSPC, FGR",18
+351,2025-07-17,Cholula,Puebla,Detención,,"SEDENA, SEMAR, FGR, SSPC",18
+352,2025-07-16,"Cárdenas, Centro",Tabasco,Detención y aseguramiento,,"SEDENA, SEMAR, SSPC, FGR, Secretaría de Seguridad de Tabasco, FGE",18
+353,,,Baja California,,167000000,"SEDENA, SEMAR, FGR, Secretaría de Seguridad de Baja California",19
+354,,,Estado de México,,,"SEDENA, SEMAR, FGR, FGJ, Secretaría de Seguridad del Estado de México",19
+355,,,Guanajuato,,,"SEDENA, FGR, PEMEX",19
+356,2025-07-22,"Agualeguas, Cerralvo",Nuevo León,Detención y aseguramiento,,"SEDENA, CNI, Policía Estatal",19
+357,,,Tabasco,,,"SEDENA, SSPC, Secretaría de Seguridad de Tabasco",19
+358,2025-08-03,Acapulco,Guerrero,Detención y aseguramiento,,"SEDENA, SEMAR, FGE, CONASE, SSPC, SSC",19
+359,2025-07-31,Puebla,Puebla,Detención,,"SEDENA, SSPC, CNI, SEMAR, FGR, SSP, Fiscalía del Estado",19
+360,,,Estado de México,,,"SEDENA, SEMAR, SSPC, FGJ, Secretaría de Seguridad del Estado de México",19
+361,2025-08-04,Tepic,Nayarit,Detención,,"Fiscalía de Quintana Roo, Fiscalía de Nayarit",19
+362,2025-08-24,Colima,Colima,Detención,,"SEMAR, INTERPOL, SSPC",20
+363,2025-08-14,Zumpango,Estado de México,Aseguramiento,,"SEDENA, Aduanas",20
+364,2025-08-15,Tultepec,Estado de México,Aseguramiento,,"SEDENA, SEMAR, SSPC, FGR, Fiscalía de la Ciudad de México, Fiscalía  del Estado de México",20
+365,2025-08-21,,"Estado de México, Jalisco, Nayarit","Cateo, detención y aseguramiento",,"SSPC, SEMAR, FGR",20
+366,2025-08-22,Acapulco,Guerrero,Aseguramiento,,SEMAR,20
+367,2025-08-19,Guadalajara,Jalisco,Detención y aseguramiento,409218,SEDENA,20
+368,2025-08-08,"General Escobedo, Apodaca, Monterrey",Nuevo León,Detención y aseguramiento,,"SEDENA, Policía Estatal",20
+369,2025-08-17,Culiacán,Sinaloa,Aseguramiento,7423000000,"SEDENA, FGR",20
+370,2025-08-21,Culiacán,Sinaloa,Aseguramiento,,"SEMAR, SSPC",20
+371,2025-08-15,Villahermosa,Tabasco,Detención,,"SEDENA, SEMAR, SSPC, FGR, Fiscalía del Estado, Policía Estatal",20
+372,2025-08-20,"Tepeji del Río de Ocampo, El Salto, Zapopan, Tlajomulco, Ixtlahuacán de los Membrillos","Hidalgo, Jalisco",Detención y aseguramiento,,"SEDENA, SEMAR, SSPC",20
+373,2025-08-22,Puebla,Puebla,Detención,,"SEMAR, SEDENA, FGJE de Puebla, SSC",20
+374,2025-08-08,Acapulco,Guerrero,Detención y aseguramiento,,"SEDENA, SEMAR, SSPC, Fiscalía del Estado, Policía Estatal",20
+375,2025-08-21,Morelia,Michoacán,Detención y aseguramiento,,"SSPC, SEDENA, Fiscalía del Estado, Policía Estatal",20
+376,2025-08-09,"Culiacán, Puebla","Sinaloa, Puebla",Estrategia nacional contra la extorsión,,"SEDENA, SEMAR, SSPC, FGE, Secretaria de Seguridad Estatal",20
+377,2025-09-03,Ciudad Juárez,Chihuahua,Detenciones y aseguramiento,7000000,"SEDENA, Fiscalía del Estado",21
+378,2025-09-03,"Ecatepec, Tecámac, Coacalco, Melchor Ocampo",Estado de México,Cateo y detenciones,,"SEDENA, SEMAR, SSPC, Secretaria de Seguridad del Estado de México, Fiscalía Estatal",21
+379,2025-09-07,Acapulco,Guerrero,Detenciones,,"SEMAR, SSPC, FGR, FGE",21
+380,2025-09-04,Matehuala,San Luis Potosí,Detención y aseguramiento,107000000,"FGR, SEDENA",21
+381,2025-09-08,"Paraíso, Centla",Tabasco,Detenciones,,"SEDENA, SEMAR, SSPC, Fuerza Interinstitucional de Reacción Táctica/FIRT Olmeca",21
+382,2025-09-06,Culiacán,Sinaloa,Cateo y aseguramiento,62100000,"SEDENA, FGR, PE",21
+383,2025-09-08,"Culiacán, Mazatlán",Sinaloa,Detenciones,,SEDENA,21
+384,2025-09-06,,"Ciudad de México, Querétaro, Nuevo León, Sonora, Tabasco, Tamaulipas, Veracruz","Detenciones, cateos y aseguramiento",,"SSPC, SEMAR, SEDENA, FGR",21
+385,2025-08-30,Acapulco,Guerrero,Detención,,"SSPC, SEMAR",21
+386,2025-08-31,Chalco,Estado de México,Localización,,SEDENA,21
+387,2025-09-02,Puebla,Puebla,Detención,,FGR,21
+388,2025-09-21,"San Quintín, Tijuana",Baja California,Detención y aseguramiento,,"FGR, SEDENA",22
+389,2025-10-02,Comondú,Baja California Sur,Detención y aseguramiento,,"SEDENA, SEMAR, Policía Estatal, CNI",22
+390,2025-10-04,Iztapalapa,Ciudad de México,Detención,,"SSPC, SEDENA, SEMAR, FGR, Fiscalía de la CDMX, Secretaría de Seguridad Pública de la CDMX",22
+391,2025-09-11,Acapulco,Guerrero,Detención y aseguramiento,,SEMAR,22
+392,2025-09-10,Acapulco,Guerrero,Detención y aseguramiento,,SEMAR,22
+393,2025-09-10,Caborca,Sonora,Detención y aseguramiento,,SEDENA,22
+394,2025-09-24,San Quintín,Sonora,Detención y aseguramiento,,SEDENA,22
+395,2025-09-21,San Quintín,Sonora,Detención y aseguramiento,,SEDENA,22
+396,2025-09-19,San Luis Potosí,San Luis Potosí,Detención y aseguramiento,,"SEDENA, SEMAR, SSPC, FGR, CNPC, PEMEX",22
+397,2025-09-16,Dos Bocas,Tabasco,Detención y aseguramiento,,"SEDENA, SEMAR, SSPC, FGR, CNPC, PEMEX",22
+398,2025-10-01,"Progreso, Seyé",Yucatán,Aseguramiento,,"SEDENA, SEMAR, SSPC, FGR, CNPC, PEMEX",22
+399,2025-09-29,Tequisquiapan,Querétaro,Aseguramiento,,"SEDENA, SEMAR, SSPC, FGR, CNPC, PEMEX",22
+400,2025-09-29,Centro,Tabasco,Detención y aseguramiento,,"SSPC, SEDENA, SEMAR, CNI, FGJ, FGE",22
+401,2025-09-20,Acolman,Estado de México,Detención y aseguramiento,,"SSPC, SEDENA, SEMAR, CNI, FGJ, FGE",22
+402,2025-09-24,Guadalajara,Jalisco,Detención y aseguramiento,,"SSPC, SEDENA, SEMAR, CNI, FGJ, FGE",22
+403,2025-09-29,Tlajomulco,Jalisco,Detención,,"SSPC, SEDENA, SEMAR, CNI, FGJ, FGE",22
+404,2025-09-24,Uriangato,Guanajuato,Detención,,"SSPC, SEDENA, SEMAR, CNI, FGJ, FGE",22

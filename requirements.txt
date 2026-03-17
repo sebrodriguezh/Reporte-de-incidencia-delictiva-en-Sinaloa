@@ -1,0 +1,7 @@
+dash
+geopandas
+gunicorn
+matplotlib
+pandas
+plotly
+shapely

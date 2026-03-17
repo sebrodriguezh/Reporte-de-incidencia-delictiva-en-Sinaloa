@@ -1,0 +1,263 @@
+/* ---------- FONT IMPORTS ---------- */
+@font-face {
+    font-family: "Franklin-Thin";
+    src: url("fonts/LibreFranklin-Light.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Franklin-SemiBold";
+    src: url("fonts/LibreFranklin-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* ---------- GLOBAL STYLES ---------- */
+:root {
+    --max-content-width: 1200px;
+    --gutter: clamp(16px, 5vw, 56px);
+    --card-bg: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "PT Serif", serif;
+    background-color: #f6f7fb;
+    color: #14262b;
+    overflow-x: hidden;
+}
+
+.content-container {
+    max-width: var(--max-content-width);
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+}
+
+/* ---------- HEADER ---------- */
+#header-container {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)),
+        url("header-bg.jpg");
+    background-size: cover;
+    /* Lift focal point so faces stay visible on different aspect ratios */
+    background-position: 50% 18%;
+    min-height: clamp(220px, 35vw, 360px);
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+}
+
+#header-inner {
+    position: relative;
+    width: min(var(--max-content-width), 100%);
+    padding: clamp(18px, 4vw, 48px);
+    margin: 0 auto;
+}
+
+
+#header-title {
+    font-size: clamp(28px, 4vw, 54px);
+    font-family: "Helvetica";
+    color: #ffffff;
+    line-height: 1.4;
+    margin: 0;
+    text-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* ---------- TABS ---------- */
+#tabs-container {
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: center;
+}
+
+.tabs-shell {
+    display: flex;
+    justify-content: center;
+}
+
+/* Barra contenedora */
+.tab-bar {
+    border: none !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(16px, 1.5vw, 24px);
+    flex-wrap: nowrap;
+    overflow: visible;
+    padding: 12px 0;
+    width: 100%;
+    margin: 0;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    border-bottom: 1px solid #eef0f3;
+}
+
+/* Tab  */
+.custom-tab {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 8px 11px;
+    font-family: "Franklin-Thin";
+    font-size: clamp(13px, 1vw, 14px);
+    letter-spacing: 0.01em;
+    flex: 0 1 auto;
+    min-width: 0;
+    outline: none;
+    box-shadow: none;
+    white-space: nowrap;
+    overflow: visible;
+    text-overflow: unset;
+    border-radius: 10px;
+}
+
+/* ---------- HOME SECTION LAYOUT ---------- */
+
+.section-container {
+    padding: clamp(28px, 5vw, 60px) var(--gutter);
+    max-width: var(--max-content-width);
+    margin: 0 auto;
+    background: var(--card-bg);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.section-title {
+    font-size: clamp(26px, 3vw, 42px);
+    font-family: "Franklin-SemiBold";
+    margin-bottom: 20px;
+    color: #14262b;
+}
+
+.section-subtitle {
+    font-size: clamp(22px, 2.6vw, 34px);
+    font-family: "Franklin-SemiBold";
+    margin-bottom: 20px;
+    color: #999999;
+}
+
+.section-paragraph {
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.section-list {
+    font-size: clamp(18px, 2vw, 22px);
+    font-family: "PT Serif", serif; 
+    line-height: 1.6;
+    margin-left: 30px; 
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.section-list li {
+    margin-bottom: 10px;
+}
+
+.inline-code {
+    background-color: #f4f4f4;
+    color: #d6336c; /* optional accent */
+    font-family: "Menlo", "Consolas", monospace;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+/* ---------- OPERATIVOS LAYOUT ---------- */
+.table-section {
+    margin-top: 40px;
+}
+
+.code-block {
+    font-family: "Menlo", "Consolas", monospace;
+    font-size: 18px;
+    background-color: #f7f7f7;
+    color: #333;
+    padding: 20px;
+    border-radius: 6px;
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    overflow-x: auto;
+    overflow-y: auto;
+    white-space: pre;
+
+}
+
+.graph-subtitle {
+    font-size: clamp(16px, 2vw, 20px);
+    font-style: italic;
+    color: #666;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+/* ---------- TABLES & GRAPHS ---------- */
+.table-section {
+    margin-top: 32px;
+    overflow-x: auto;
+}
+
+.dash-spreadsheet-container {
+    width: 100%;
+}
+
+.dash-table-container {
+    width: 100%;
+}
+
+.dash-graph {
+    width: 100% !important;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 960px) {
+    .tabs-shell {
+        padding-inline: clamp(12px, 4vw, 24px);
+    }
+
+    .tab-bar {
+        gap: clamp(10px, 2vw, 16px);
+    }
+
+    .section-container {
+        padding-inline: clamp(18px, 4vw, 28px);
+        box-shadow: none;
+    }
+}
+
+@media (max-width: 640px) {
+    #header-inner {
+        padding-inline: clamp(16px, 5vw, 26px);
+    }
+
+    .custom-tab {
+        padding: 6px 9px;
+        font-size: 12px;
+        letter-spacing: 0.005em;
+    }
+
+    .section-paragraph,
+    .graph-subtitle {
+        text-align: justify;
+    }
+
+    .tab-bar {
+        gap: clamp(8px, 3vw, 12px);
+        padding: 10px 0;
+    }
+}

@@ -1,0 +1,1302 @@
+PersonaID,DetencionID,Nombre_Completo,Edad,Orden_Detención_EUA,Alias_o_Cargo,Cartel_Organization
+1,101,,,False,,nan
+2,102,Pedro N,,False,Encargado de plaza,cartel de santa rosa de lima
+3,102,María Reyna N,,False,Colaboradora,cartel de santa rosa de lima
+4,103,Javier N,50,False,,nan
+5,103,Michael N,27,False,,nan
+6,103,Juan José N,24,False,,nan
+7,103,Axel Yahir N,15,False,,nan
+8,103,José Guadalupe N,30,False,,nan
+9,103,Gerónimo N,31,False,,nan
+10,103,Cristian Jovany N,29,False,,nan
+11,103,José Luis N,38,False,,nan
+12,104,Andrew N,,False,Líder de la organización,"cds, cjng"
+13,105,,,False,,nan
+14,105,,,False,,nan
+15,105,,,False,,nan
+16,105,,,False,,nan
+17,105,,,False,,nan
+18,105,,,False,,nan
+19,105,,,False,,nan
+20,105,,,False,,nan
+21,105,,,False,,nan
+22,105,,,False,,nan
+23,105,,,False,,nan
+24,106,"Luis Mario N ""El Pepino""",,False,Jefe de Plaza,cdn
+25,106,,,False,,nan
+26,106,,,False,,nan
+27,106,,,False,,nan
+28,106,,,False,,nan
+29,107,"José Alberto N ""Vaquero""",,False,Jefe de Plaza,cdn
+30,107,,,False,,cdn
+31,107,,,False,,cdn
+32,107,,,False,,cdn
+33,107,,,False,,cdn
+34,107,,,False,,cdn
+35,107,,,False,,cdn
+36,107,,,False,,cdn
+37,107,,,False,,cdn
+38,107,,,False,,cdn
+39,108,Jesús N,,False,Presunto integrante,cjng
+40,109,"Edwin N ""El Max""",,False,Jefe de Célula,"cds, los mayos"
+41,109,,,False,,nan
+42,109,,,False,,nan
+43,109,,,False,,nan
+44,109,,,False,,nan
+45,109,,,False,,nan
+46,109,,,False,,nan
+47,109,,,False,,nan
+48,109,,,False,,nan
+49,109,,,False,,nan
+50,109,,,False,,nan
+51,109,,,False,,nan
+52,109,,,False,,nan
+53,109,,,False,,nan
+54,109,,,False,,nan
+55,109,,,False,,nan
+56,109,,,False,,nan
+57,109,,,False,,nan
+58,109,,,False,,nan
+59,109,,,False,,nan
+60,111,,,False,Cuarto nivel en la estructura,los salazar
+61,111,,,False,,los salazar
+62,111,,,False,,los salazar
+63,111,,,False,,los salazar
+64,111,,,False,,los salazar
+65,111,,,False,,los salazar
+66,112,"Javier Feliciano N ""El Cuza"" ",,False,Presunto integrante,"cds, los salazar"
+67,112,Jesús Carmelo N,,True,Presunto integrante,"cds, los salazar"
+68,113,"Zhi Dong N ""Brother Wang""",,True,"Distribución internacional de droga, lavado de dinero",nan
+69,114,,,False,,nan
+70,115,,,False,,nan
+71,118,,,False,"Delitos contra la salud, secuestro",nan
+72,118,,,False,"Delitos contra la salud, secuestro",nan
+73,118,,,False,"Delitos contra la salud, secuestro",nan
+74,118,,,False,"Delitos contra la salud, secuestro",nan
+75,118,,,False,"Delitos contra la salud, secuestro",nan
+76,118,,,False,"Delitos contra la salud, secuestro",nan
+77,118,,,False,"Delitos contra la salud, secuestro",nan
+78,118,,,False,"Delitos contra la salud, secuestro",nan
+79,118,,,False,"Delitos contra la salud, secuestro",nan
+80,118,,,False,"Delitos contra la salud, secuestro",nan
+81,118,,,False,"Delitos contra la salud, secuestro",nan
+82,118,,,False,"Delitos contra la salud, secuestro",nan
+83,118,,,False,"Delitos contra la salud, secuestro",nan
+84,118,,,False,"Delitos contra la salud, secuestro",nan
+85,118,,,False,"Delitos contra la salud, secuestro",nan
+86,119,Josseline N,,False,Jefa de la red de comunicaciones y vigilancia,nan
+87,119,Sergio N,,False,"Defensa legal de un grupo delictivo, cooptación de autoridades",nan
+88,120,,,False,,nan
+89,120,,,False,,nan
+90,120,,,False,,nan
+91,120,,,False,,nan
+92,120,,,False,,nan
+93,120,,,False,,nan
+94,120,,,False,,nan
+95,120,,,False,,nan
+96,120,,,False,,nan
+97,121,Itania N,,False,Operadora logística,nan
+98,122,Alejandro N,,False,Lider de una célula delictiva,nan
+99,122,,,False,,nan
+100,122,,,False,,nan
+101,122,,,False,,nan
+102,122,,,False,,nan
+103,122,,,False,,nan
+104,122,,,False,,nan
+105,122,,,False,,nan
+106,122,,,False,,nan
+107,123,José Enrique N,,False,,nan
+108,123,,,False,,nan
+109,123,,,False,,nan
+110,123,,,False,,nan
+111,123,,,False,,nan
+112,123,,,False,,nan
+113,123,,,False,,nan
+114,123,,,False,,nan
+115,124,Marcelino N,,False,"Jefe de una célula delictiva, generador de violencia, Jefe de Escoltas",nan
+116,124,,,False,,nan
+117,124,,,False,,nan
+118,124,,,False,,nan
+119,125,,,False,,nan
+120,126,,,False,,nan
+121,126,,,False,,nan
+122,126,,,False,,nan
+123,126,,,False,,nan
+124,126,,,False,,nan
+125,126,,,False,,nan
+126,126,,,False,,nan
+127,128,,,False,Secuestro,nan
+128,128,,,False,Secuestro,nan
+129,129,,,False,Tráfico de personas,nan
+130,129,,,False,Tráfico de personas,nan
+131,130,,,False,Presunto integrante,nan
+132,130,,,False,Presunto integrante,nan
+133,130,,,False,Presunto integrante,nan
+134,130,,,False,,nan
+135,130,,,False,,nan
+136,130,,,False,,nan
+137,130,,,False,,nan
+138,132,Rodolfo N,,False,Director Operativo de la Policía Municipal de Ixtapaluca,nan
+139,132,Eraclio N,,False,Director de Seguridad del Municipio de Tejupilco,nan
+140,132,Omar N,,False,Subdirector de la Policía Municipal de Naucalpan,nan
+141,132,María Elena N,,False,Presidenta municipal de Amanalco,nan
+142,132,Manuel Alejandro N,,False,Director de Seguridad Pública de Amanalco,nan
+143,132,Ellery Guadalupe N,,False,Director del DIF,nan
+144,132,,,False,,nan
+145,132,,,False,,nan
+146,132,,,False,,nan
+147,132,,,False,,nan
+148,132,,,False,,nan
+149,132,,,False,,nan
+150,132,,,False,,nan
+151,132,,,False,,nan
+152,132,,,False,,nan
+153,132,,,False,,nan
+154,132,,,False,,nan
+155,132,,,False,,nan
+156,132,,,False,,nan
+157,132,,,False,,nan
+158,132,,,False,,nan
+159,132,,,False,,nan
+160,132,,,False,,nan
+161,132,,,False,,nan
+162,133,,,False,,nan
+163,133,,,False,,nan
+164,133,,,False,,nan
+165,133,,,False,,nan
+166,134,,,False,Delito de desaparición forzada,nan
+167,134,,,False,Delito de desaparición forzada,nan
+168,134,,,False,Delito de desaparición forzada,nan
+169,134,,,False,Delito de desaparición forzada,nan
+170,134,,,False,Delito de desaparición forzada,nan
+171,134,,,False,Delito de desaparición forzada,nan
+172,135,Ismael N,,False,Lider de un grupo independiente,nan
+173,136,Vicente N,,False,Vinculado con un grupo delictivo,nan
+174,137,Jaime N,,False,Lider de organización,nan
+175,138,Omar N,,False,"Generador de violencia, coordina tráfico transfronterizo de droga, migrantes y armas; la producción y comercialiación de estupefacientes, secuestro y extorsión","cds, los chapitos"
+176,139,,,False,,nan
+177,139,,,False,,nan
+178,140,,,False,,nan
+179,140,,,False,,nan
+180,140,,,False,,nan
+181,141,Carlos Mario N,,False,"Líder de un grupo delictivo, encargado de la logística de tráfico de personas",nan
+182,141,,,False,,nan
+183,141,,,False,,nan
+184,141,,,False,,nan
+185,141,,,False,,nan
+186,141,,,False,,nan
+187,141,,,False,,nan
+188,141,,,False,,nan
+189,141,,,False,,nan
+190,141,,,False,,nan
+191,143,Francisco N,,False,Presunto integrante,nan
+192,144,Jose Luis N,,False,Presunto integrante de una célula delictiva independiente,nan
+193,145,José Jaime N,,False,Coordinador de una célula delictiva,nan
+194,145,,,False,Presunto integrante,nan
+195,145,,,False,Presunto integrante,nan
+196,145,,,False,Presunto integrante,nan
+197,145,,,False,Presunto integrante,nan
+198,145,,,False,Presunto integrante,nan
+199,145,,,False,Presunto integrante,nan
+200,145,,,False,Presunto integrante,nan
+201,146,Arnulfo N,,False,Presunto integrante,nan
+202,146,,,False,Presunto integrante,nan
+203,146,,,False,Presunto integrante,nan
+204,147,Elier Jassiel N,,False,Encargado de producción y tráfico de fentanilo,nan
+205,147,Javier Alonso n,,False,Encargado de producción y tráfico de fentanilo,nan
+206,149,Paul Alexander N,,False,"Operador de una célula, coordinaba vigilancia, robo de vehículos y homicidio de integrantes de grupos rivales, además de suministro de armas de grueso calibre, artefactos explosivos, improvisados y participar en el trasiego de droga",nan
+207,149,Karla N,,False,Encargada de distribución de droga y resguardo de vehículos robados,nan
+208,150,,,False,,nan
+209,150,,,False,,nan
+210,151,Crescencio N,,True,Distribución de cocaína y vínculos con el narcotráfico,nan
+211,152,Adrian N,,False,Vinculado con la elaboración de fentanilo,nan
+212,153,Hernán N,,False,Responsable de trasiego de droga hacia los Estados Unidos,nan
+213,154,,,False,,nan
+214,154,,,False,,nan
+215,154,,,False,,nan
+216,154,,,False,,nan
+217,154,,,False,,nan
+218,154,,,False,,nan
+219,154,,,False,,nan
+220,154,,,False,,nan
+221,154,,,False,,nan
+222,155,Héctor Gustavo N,,False,Generador de violencia e integrante de una célula delictiva,nan
+223,156,Rodolfo N,,False,Responsable del ataque a un bar,nan
+224,157,,,False,,nan
+225,157,,,False,,nan
+226,157,,,False,,nan
+227,157,,,False,,nan
+228,157,,,False,,nan
+229,157,,,False,,nan
+230,157,,,False,,nan
+231,157,,,False,,nan
+232,157,,,False,,nan
+233,157,,,False,,nan
+234,158,Josué N,,False,Identificado como uno de los principales generadores de violencia en la entidad,"los mayos, los rusos"
+235,160,,,False,Relacionados con el delito de desaparición forzada,nan
+236,160,,,False,Relacionados con el delito de desaparición forzada,nan
+237,160,,,False,Relacionados con el delito de desaparición forzada,nan
+238,160,,,False,Relacionados con el delito de desaparición forzada,nan
+239,160,,,False,Relacionados con el delito de desaparición forzada,nan
+240,160,,,False,Relacionados con el delito de desaparición forzada,nan
+241,160,,,False,Relacionados con el delito de desaparición forzada,nan
+242,160,,,False,Relacionados con el delito de desaparición forzada,nan
+243,160,,,False,Relacionados con el delito de desaparición forzada,nan
+244,160,,,False,Relacionados con el delito de desaparición forzada,nan
+245,160,,,False,Relacionados con el delito de desaparición forzada,nan
+246,161,Selvin Abigail N,,False,Lider de una estructura delictiva transnacional dedicada al tráfico de drogas en la región norte de Guatemala y en la frontera con México,nan
+247,162,Fernando Emanuel N,,False,,nan
+248,162,Santos N,,False,,nan
+249,162,José N,,False,,nan
+250,164,,,False,Trabajador del Ayuntamiento,nan
+251,164,,,False,Trabajador del Ayuntamiento,nan
+252,164,,,False,Trabajador del Ayuntamiento,nan
+253,164,,,False,Policía Municipal,nan
+254,164,,,False,Policía Municipal,nan
+255,164,,,False,Policía Municipal,nan
+256,164,,,False,,nan
+257,164,,,False,,nan
+258,164,,,False,,nan
+259,164,,,False,,nan
+260,164,,,False,,nan
+261,164,,,False,,nan
+262,164,,,False,,nan
+263,164,,,False,,nan
+264,164,,,False,,nan
+265,165,Norma Idalia N,,False,"Generadora de violencia, líder de un grupo delictivo, dedicado a la venta de hidrocarburo robado, droga, armas, homicidios, delitos de alto impacto",cartel de santa rosa de lima
+266,165,,,False,,cartel de santa rosa de lima
+267,165,,,False,,cartel de santa rosa de lima
+268,165,,,False,,cartel de santa rosa de lima
+269,165,,,False,,cartel de santa rosa de lima
+270,165,,,False,,cartel de santa rosa de lima
+271,165,,,False,,cartel de santa rosa de lima
+272,166,Marco Antonio N,,False,"Líder de un grupo delictivo generador de violencia, cuenta con orden de aprehensión vigente por delitos contra la salud",cida
+273,166,,,False,Presunto integrante,cida
+274,166,,,False,Presunto integrante,cida
+275,166,,,False,Presunto integrante,cida
+276,166,,,False,Presunto integrante,cida
+277,166,,,False,Presunto integrante,cida
+278,167,,,False,Integrante de una institución de procuración de justicia federal,nan
+279,168,David Adrián N,,False,Integrante de un grupo delictivo generador de violencia y autor material del homicidio cometido en contra un Magistrado,nan
+280,169,Alexander N,,False,"Generador de violencia, cuenta con varias denuncias por extorsión en el mercado Central de Acapulco, relacionado con una carpeta de investigación por el delito de desplazamiento forzado interno","los mayos, los rusos"
+281,170,Miguel Ángel N,,False,Vinculado con los delitos de homicidio y extorsión,cds
+282,171,,,False,,nan
+283,171,,,False,,nan
+284,171,,,False,,nan
+285,172,Juan Manuel N,,False,Jefe de una célula delictiva,"cds, los chapitos"
+286,172,,,False,Presunto integrante,"cds, los chapitos"
+287,172,,,False,Presunto integrante,"cds, los chapitos"
+288,172,,,False,Presunto integrante,"cds, los chapitos"
+289,172,,,False,Presunto integrante,"cds, los chapitos"
+290,173,,,False,,nan
+291,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+292,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+293,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+294,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+295,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+296,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+297,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+298,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+299,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+300,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+301,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+302,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+303,174,,,False,"Policía Estatal, acusado por el delito de desaparición forzada de personas",nan
+304,175,,,False,,nan
+305,176,,,False,,nan
+306,176,,,False,,nan
+307,176,,,False,,nan
+308,176,,,False,,nan
+309,176,,,False,,nan
+310,176,,,False,,nan
+311,176,,,False,,nan
+312,176,,,False,,nan
+313,176,,,False,,nan
+314,177,,,False,Orden de aprehensión por los delitos de extorsión agravada y asociación delictuosa,nan
+315,177,,,False,Orden de aprehensión por los delitos de extorsión agravada y asociación delictuosa,nan
+316,179,,,False,,nan
+317,179,,,False,,nan
+318,179,,,False,,nan
+319,179,,,False,,nan
+320,179,,,False,,nan
+321,179,,,False,,nan
+322,179,,,False,,nan
+323,179,,,False,,nan
+324,179,,,False,,nan
+325,179,,,False,,nan
+326,179,,,False,,nan
+327,179,,,False,,nan
+328,179,,,False,,nan
+329,179,,,False,,nan
+330,179,,,False,,nan
+331,179,,,False,,nan
+332,179,,,False,,nan
+333,179,,,False,,nan
+334,179,,,False,,nan
+335,179,,,False,,nan
+336,180,,<18,False,Generador de violencia,nan
+337,180,,<18,False,Generador de violencia,nan
+338,180,,<18,False,Generador de violencia,nan
+339,180,,<18,False,Generador de violencia,nan
+340,180,,<18,False,Generador de violencia,nan
+341,180,,<18,False,Generador de violencia,nan
+342,180,,<18,False,Generador de violencia,nan
+343,180,,,False,Generador de violencia,nan
+344,180,,,False,Generador de violencia,nan
+345,180,,,False,Generador de violencia,nan
+346,180,,,False,Generador de violencia,nan
+347,180,,,False,Generador de violencia,nan
+348,180,,,False,Generador de violencia,nan
+349,180,,,False,Generador de violencia,nan
+350,180,,,False,Generador de violencia,nan
+351,180,,,False,Generador de violencia,nan
+352,180,,,False,Generador de violencia,nan
+353,180,,,False,Generador de violencia,nan
+354,180,,,False,Generador de violencia,nan
+355,180,,,False,Generador de violencia,nan
+356,180,,,False,Generador de violencia,nan
+357,180,,,False,Generador de violencia,nan
+358,180,,,False,Generador de violencia,nan
+359,180,,,False,Generador de violencia,nan
+360,180,,,False,Generador de violencia,nan
+361,180,,,False,Generador de violencia,nan
+362,180,,,False,Generador de violencia,nan
+363,181,,,False,Generador de violencia,"cds, los mayos"
+364,181,,,False,Generador de violencia,"cds, los mayos"
+365,181,,,False,Generador de violencia,"cds, los mayos"
+366,181,,,False,Generador de violencia,"cds, los mayos"
+367,181,,,False,Generador de violencia,"cds, los mayos"
+368,183,Juan Carlos N,,False,"Operador financiero de un grupo delictivo, señalado como responsable del incremento de la incidencia delictiva en el Estado. Supervisaba la producción y trasiego de fentanilo, metanfetamina, cocaína y heroína hacia Estados Unidos.","cds, los mayos"
+369,184,,,False,,"cds, los chapitos"
+370,184,,,False,,"cds, los chapitos"
+371,184,,,False,,"cds, los chapitos"
+372,184,,,False,,"cds, los chapitos"
+373,184,,,False,,"cds, los chapitos"
+374,184,,,False,,"cds, los chapitos"
+375,185,Raúl Alonso N,,False,Vinculados a un grupo delictivo,"cds, los chapitos"
+376,185,Héctor Abel N,,False,Vinculados a un grupo delictivo,"cds, los chapitos"
+377,186,,,False,,"cds, los mayos"
+378,186,,,False,,"cds, los mayos"
+379,186,,,False,,"cds, los mayos"
+380,186,,,False,,"cds, los mayos"
+381,186,,,False,,"cds, los mayos"
+382,186,,,False,,"cds, los mayos"
+383,186,,,False,,"cds, los mayos"
+384,186,,,False,,"cds, los mayos"
+385,186,,,False,,"cds, los mayos"
+386,186,,,False,,"cds, los mayos"
+387,186,,,False,,"cds, los mayos"
+388,186,,,False,,"cds, los mayos"
+389,186,,,False,,"cds, los mayos"
+390,186,,,False,,"cds, los mayos"
+391,187,Joel N,,False,"Generador de violencia en el estado y responsable de los laboratorios clandestinos utilizados para la fabricación de droga sintética en el municipio de Elota, Sinaloa",cds
+392,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+393,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+394,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+395,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+396,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+397,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+398,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+399,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+400,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+401,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+402,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+403,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+404,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+405,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+406,189,,,False,"Policía municipal, relacionado con una red de corrupción y extorsión",nan
+407,190,Esmeralda N,,False,Presunto integrante de una célula delictiva,cartel de santa rosa de lima
+408,190,,,False,Presunto integrante de una célula delictiva,cartel de santa rosa de lima
+409,190,,,False,Presunto integrante de una célula delictiva,cartel de santa rosa de lima
+410,190,,,False,Presunto integrante de una célula delictiva,cartel de santa rosa de lima
+411,190,,,False,Presunto integrante de una célula delictiva,cartel de santa rosa de lima
+412,191,Marco Antonio Ortega Delgado,27,False,"Relacionado con una agresión donde perdieron la vida dos custodios y uno más resulto herido en un penal de León. Además se le relaciona con varios homicidios en el estado y se le considera el principal distribuidor de droga en la Central de Abastos de León, Guanajuato.",cjng
+413,191,Pedro Tapia Pérez,,False,,cjng
+414,192,Gerardo N,,False,Autor del homicidio de un empleado de una empresa refresquera,nan
+415,192,Mauro N,,False,Autor del homicidio de un empleado de una empresa refresquera,nan
+416,192,,,False,,nan
+417,192,,,False,,nan
+418,192,,,False,,nan
+419,193,,,False,,nan
+420,193,,,False,,nan
+421,193,,,False,,nan
+422,193,,,False,,nan
+423,193,,,False,,nan
+424,193,,,False,,nan
+425,193,,,False,,nan
+426,193,,,False,,nan
+427,193,,,False,,nan
+428,193,,,False,,nan
+429,193,,,False,,nan
+430,193,,,False,,nan
+431,193,,,False,,nan
+432,193,,,False,,nan
+433,193,,,False,,nan
+434,193,,,False,,nan
+435,193,,,False,,nan
+436,193,,,False,,nan
+437,193,,,False,,nan
+438,193,,,False,,nan
+439,193,,,False,,nan
+440,193,,,False,,nan
+441,193,,,False,,nan
+442,193,,,False,,nan
+443,193,,,False,,nan
+444,193,,,False,,nan
+445,193,,,False,,nan
+446,193,,,False,,nan
+447,193,,,False,,nan
+448,193,,,False,,nan
+449,193,,,False,,nan
+450,193,,,False,,nan
+451,193,,,False,,nan
+452,193,,,False,,nan
+453,193,,,False,,nan
+454,193,,,False,,nan
+455,193,,,False,,nan
+456,194,,,False,"Relacionados con Hiram N, encargado de una célula dedicada al robo de hidrocarburo",nan
+457,194,,,False,"Relacionados con Hiram N, encargado de una célula dedicada al robo de hidrocarburo",nan
+458,195,Esmeralda N,,False,Acusada por el delito de desaparición en contra de dos particulares.,nan
+459,196,Ruben N,,False,Jefe de una célula,nan
+460,196,,,False,Integrante de un grupo delictivo,nan
+461,196,,,False,Integrante de un grupo delictivo,nan
+462,196,,,False,Integrante de un grupo delictivo,nan
+463,196,,,False,Integrante de un grupo delictivo,nan
+464,196,,,False,Integrante de un grupo delictivo,nan
+465,196,,,False,Integrante de un grupo delictivo,nan
+466,196,,,False,Integrante de un grupo delictivo,nan
+467,196,,,False,Integrante de un grupo delictivo,nan
+468,197,Rogelio N,,False,"Cuenta con una orden de aprehensión por homicidio en el estado de Durango, además se le relaciona con el uso de artefactos explosivos para generar violencia en Sinaloa, Durango y Coahuila","cds, los chapitos"
+469,198,Ricardo N,,False,Operador de una célula delictiva,cdn
+470,201,,,False,Conductor de un tractocamión procedente de Jalisco con destino a Tijuana,nan
+471,202,Mauro N,,False,"Piloto aviador y operador clave de una organización delictiva, además de ser hombre de confianza del líder del grupo delictivo","cds, los chapitos"
+472,203,,,False,,nan
+473,203,,,False,,nan
+474,205,Christian Alejandro N,,False,"Generador de violencia, jefe de una organización delictiva, responsable de la distribución de droga, secuestros, homicidios y cobro de piso.",cartel de santa rosa de lima
+475,206,Sotero N,,True,Relacionado con el tráfico de drogas y armas. Cuenta con una orden de extradición por haber escapado de una prisión federal en Laredo y McAllen,nan
+476,207,Aaron N,,True,"Cuentan con una orden de extradición de Estados Unidos, acusados por los delitos de distribución de fentanilo y posesión de armas de fuego",nan
+477,207,Hong Thoa N,,True,"Cuentan con una orden de extradición de Estados Unidos, acusados por los delitos de distribución de fentanilo y posesión de armas de fuego",nan
+478,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+479,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+480,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+481,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+482,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+483,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+484,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+485,208,,,False,Ocupaba el 3er y 4to nivel dentro de la estructura de una célula delictiva.,nan
+486,209,,,False,,nan
+487,209,,,False,,nan
+488,209,,,False,,nan
+489,210,Francisco Manuel N,,False,Líder en la región,los panchitos
+490,210,,,False,Presunto integrante,los panchitos
+491,210,,,False,Presunto integrante,los panchitos
+492,210,,,False,Presunto integrante,los panchitos
+493,210,,,False,Presunto integrante,los panchitos
+494,210,,,False,Presunto integrante,los panchitos
+495,210,,,False,Presunto integrante,los panchitos
+496,211,Humberto N,,True,Generador de violencia y líder de la región,los chapitos
+497,212,Jonathan N,,False,"2do nivel dentro de una célula delictiva y presenta órdenes de aprehensión por homicidio calificado, asociación delictuosa y desaparición de personas.","cds, los chapitos"
+498,212,Francisco N,,False,Cuenta con órden de aprehensión por desaparición de personas y asociación delictuosa,nan
+499,212,Octavio N,,False,Cuenta con órden de aprehensión por desaparición de personas y asociación delictuosa,nan
+500,213,Bryan N,,False,Operador de un grupo delictivo de la región,"cds, los chapitos"
+501,213,Eric N,,False,Autor material del homicidio ocurrido en plaza Carso en abril de 2023,"cds, los chapitos"
+502,214,José Ángel N,,True,"Operador de una organización criminal. Se encargaba de la planeación de rutas para la distribución de fentanilo, cocaína y metanfetamina a nivel internacional. Cuenta con una orden de aprehensión por tráfico y distribución en los EE.UU.","cds, los chapitos"
+503,215,Kevin Alonso N,,False,"Responsable de la seguridad del líder de una organización criminal y coordinaba la compra de armas y municiones. Se le relaciona con homicidios, extorsiones y ataques a la autoridad, así como generar violencia en la entidad.","cds, los chapitos"
+504,215,Gustavo N,,False,,"cds, los chapitos"
+505,217,Leonel N,34,False,"Perteneciente a una célula delictiva, cuenta con una orden de aprehensión por secuestro agravado, tráfico de drogas y de personas. Es identificado como uno de los 10 criminales peligrosos más buscados en los estados de Chihuahua y Texas.","cds, los cabrera"
+506,217,,,False,Perteneciente a una célula delictiva,"cds, los cabrera"
+507,217,,,False,Perteneciente a una célula delictiva,"cds, los cabrera"
+508,218,Abraham N,,True,Es uno de los principales operadores financieros de un grupo delictivo; se le relaciona con actividades de lavado de dinero.,cjng
+509,218,,,False,Presunto integrante,cjng
+510,218,,,False,Presunto integrante,cjng
+511,218,,,False,Presunto integrante,cjng
+512,219,Gerardo N,,False,"Jefe operativo y segundo hombre de importancia de un grupo delincuencial, generador de violencia y responsable de dirigir las actividades de extorsión a los productores de limón y aguacate, así como distribución de droga, secuestros, homicidios y cobro de piso. También es responsable del homicidio de 2 integrantes de la FGR, ocurrido en febrero de 2025.",los blancos de troya
+513,220,Roberto N,38,True,Cuenta con una orden de aprehensión en los E.E.U.U por los delitos de conspiración con la Delincuencia Organizada y delitos contra la salud. También se le aseguraron dosis de droga.,nan
+514,221,Scott Harvey Daniel N,41,False,,"cds, los rusos"
+515,222,,,False,,nan
+516,222,,,False,,nan
+517,223,Casto N,35,False,"Jefe de plaza y generador de violencia, afín a una organización delictiva.",nan
+518,223,Selene N,31,False,,nan
+519,224,,,False,,nan
+520,224,,,False,,nan
+521,224,,,False,,nan
+522,224,,,False,,nan
+523,224,,,False,,nan
+524,224,,,False,,nan
+525,224,,,False,,nan
+526,224,,,False,,nan
+527,224,,,False,,nan
+528,224,,,False,,nan
+529,224,,,False,,nan
+530,224,,,False,,nan
+531,225,,,False,,nan
+532,225,,,False,,nan
+533,225,,,False,,nan
+534,226,,,False,,nan
+535,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+536,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+537,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+538,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+539,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+540,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+541,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+542,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+543,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+544,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+545,227,,,False,Presunto integrante de la Delincuencia Organizada,cártel del golfo
+546,228,,,False,,nan
+547,229,,,False,Célula criminal perteneciente a un grupo delictivo.,nan
+548,229,,,False,Célula criminal perteneciente a un grupo delictivo.,nan
+549,229,,,False,Célula criminal perteneciente a un grupo delictivo.,nan
+550,230,,,False,,nan
+551,230,,,False,,nan
+552,230,,,False,,nan
+553,230,,,False,,nan
+554,231,,,False,,nan
+555,231,,,False,,nan
+556,231,,,False,,nan
+557,231,,,False,,nan
+558,232,"Jonathan Godínez Ramírez ""Jonny Jumper""",,False,Jefe de plaza,cjng
+559,234,Francisco Javier N,,False,"Acusado por los delitos de prestar y ocultar apoyo material y recursos a terroristas, conspiración narcoterrorista, conspiración de crimen organizado y conspiración para traficar extranjeros; considerado como objetivo preioritario e integrante de los 10 prófugos más buscados del FBI.",mara salvatrucha
+560,235,José Francisco N,,False,"Líder de la célula y responsable del ataque al Bar ""Los Cantaritos"" en Querétaro, donde perdieron la vida 10 personas y de ordenar agresiones a grupos rivales y autoridades.","cartel de santa rosa de lima, cdg, escorpiones"
+561,235,José Remedios N,,False,"Líder de homicidas de una célula delictiva, identificado como uno de los principales generadores de violencia de la región de Guanajuato y Querétaro.",cartel de santa rosa de lima
+562,235,Sandra N,,False,Líder de la célula y enlace operativo vinculada con la compra y venta de droga en la región.,cartel de santa rosa de lima
+563,235,,,False,"Integrante de un grupo delictivo vinculado con delincuencia organizada, secuestro, robo de hidrocarburo, venta de droga, ataques armados y homicidios.",cartel de santa rosa de lima
+564,235,,,False,"Integrante de un grupo delictivo vinculado con delincuencia organizada, secuestro, robo de hidrocarburo, venta de droga, ataques armados y homicidios.",cartel de santa rosa de lima
+565,235,,,False,"Integrante de un grupo delictivo vinculado con delincuencia organizada, secuestro, robo de hidrocarburo, venta de droga, ataques armados y homicidios.",cartel de santa rosa de lima
+566,235,,,False,"Integrante de un grupo delictivo vinculado con delincuencia organizada, secuestro, robo de hidrocarburo, venta de droga, ataques armados y homicidios.",cartel de santa rosa de lima
+567,235,,,False,"Integrante de un grupo delictivo vinculado con delincuencia organizada, secuestro, robo de hidrocarburo, venta de droga, ataques armados y homicidios.",cartel de santa rosa de lima
+568,235,,,False,"Integrante de un grupo delictivo vinculado con delincuencia organizada, secuestro, robo de hidrocarburo, venta de droga, ataques armados y homicidios.",cartel de santa rosa de lima
+569,236,,,False,,cds
+570,236,,,False,,cds
+571,236,,,False,,cds
+572,238,,,False,,nan
+573,238,,,False,,nan
+574,239,,,False,,nan
+575,239,,,False,,nan
+576,240,,,False,"Ciudadano estadounidense, quien cuenta con orden de aprehensión en Arizona.",nan
+577,240,,,False,,nan
+578,241,Jesse N,22,False,Relacionado a un grupo delictivo generador de violencia en la entidad.,"cds, los chapitos"
+579,241,Juan Carlos N,33,False,"Relacionado a un grupo delictivo generador de violencia en la entidad y responsable de la muerte de 2 menores de edad en el mes de enero, privaciones ilegales de la libertad y reclutamiento.","cds, los chapitos"
+580,241,,,False,Generador de violencia,"cds, los chapitos"
+581,241,,,False,Generador de violencia,"cds, los chapitos"
+582,242,José Gregorio N,51,False,Líder de una célula delictiva responsable del reclutamiento de personas en campos de adiestramiento,cjng
+583,242,Abril N,43,False,Presunto integrante,cjng
+584,243,David Roberto N,28,False,"El detenido cuenta con una orden de aprehensión por homicidio calificado y tentativa de homicidio. Es considerado operador principal dentro de una célula delictiva que opera en la región, además de ser encargado de realizar secuestros, extorsiones y homicidios.",los rusos
+585,244,Jonathan N,,False,,nan
+586,244,Ubaldo N,,False,,nan
+587,245,Leonel N,,False,Líder del Cártel de Santa Rosa de Lima en Guanajuato. Se le señala de ser el autor intelectual y operativo de una emboscada en el que en diciembre de 2024 en el que cuatro elementos de las Fuerzas de Seguridad Pública del estado de Guanajuato fueron asesinados en la localidad de Uriangato.,cartel de santa rosa de lima
+588,246,Antonio N,,False,,nan
+589,247,Francisco Javer N,,False,"Uno de los líderes de células en diversos municipios de Tabasco, donde mantenía el control de la venta y distribución de droga, responsable de la extorsión a comerciantes, así como de agresiones a grupos rivales",la barredora
+590,248,Jorge Luis N,,False,Formaba parte de una agrupación criminal con actividades ilícitas en Tabasco.,la barredora
+591,248,Edson Aldair N,,False,Formaba parte de una agrupación criminal con actividades ilícitas en Tabasco.,la barredora
+592,249,Adrián N,33,False,Presunto generador de violencia en la región.,la barredora
+593,250,Dalia N,,False,,nan
+594,250,María Raquel N,,False,,nan
+595,250,Noé N,,False,,nan
+596,250,José Antonio N,,False,,nan
+597,251,Horacio N,,False,"Operador financiero y cumplía con la función de pagar nóminas en Culiacán y Sonora, así como gestionar encargos que le realizaba.",cds
+598,251,,,False,Presunto integrante,cds
+599,251,,,False,Presunto integrante,cds
+600,251,,,False,Presunto integrante,cds
+601,251,,,False,Presunto integrante,cds
+602,252,Ataulfo López Flores,,False,Jefe de Plaza afin a una orgnización delictiva con preencia en Chiapas y Guatemala.,ccyg
+603,252,Ivan N,,False,,ccyg
+604,252,Carlos N,,False,,ccyg
+605,254,,,False,,nan
+606,254,,,False,,nan
+607,255,,,False,,nan
+608,255,,,False,,nan
+609,255,,,False,,nan
+610,255,,,False,,nan
+611,255,,,False,,nan
+612,256,,,False,,nan
+613,256,,,False,,nan
+614,256,,,False,,nan
+615,256,,,False,,nan
+616,256,,,False,,nan
+617,256,,,False,,nan
+618,256,,,False,,nan
+619,256,,,False,,nan
+620,256,,,False,,nan
+621,256,,,False,,nan
+622,256,,,False,,nan
+623,256,,,False,,nan
+624,256,,,False,,nan
+625,256,,,False,,nan
+626,257,José Benito N,,False,"Líder de una célula criminal con operaciones en el municipio de Matías Romero, Istmo de Tehuantepec.",los cromo
+627,258,,,False,,nan
+628,259,,,False,,nan
+629,259,,,False,,nan
+630,259,,,False,,nan
+631,259,,,False,,nan
+632,259,,,False,,nan
+633,259,Joel Alfonso N,,False,"Líder de una célula delictiva dedicada a la fabricación y distribución de drogas, que operaba en Puebla y Sinaloa.","cds, los mayos"
+634,260,,,False,Delito de trata de personas en su modalidad prostitución.,nan
+635,261,César Moisés Hernández,34,False,"Acusado de matar a la agente Abigail Esparza Reyes, jefa de Enlace Internacional de la Fuerza Estatal de Seguridad Ciudadana (FESC).",nan
+636,262,Daniel N,,False,"Presunto líder de una célula del grupo delictivo La Línea, en el municipio de Aldama, Chihuahua. El detenido era buscado por autoridades estadounidenses por delitos de narcotráfico, homicidio y tortura.",la linea
+637,262,,,False,,nan
+638,262,,,False,,nan
+639,262,,,False,,nan
+640,263,Samuel N,,False,"Operador relevante de un grupo delictivo, jefe de plaza de Guamúchil y responsable del incremento de la incidencia delictiva en Sinaloa.","cds, los chapitos"
+641,263,,,False,"Presunta responsabilidad en los delitos de portación de arma de fuego de uso exclusivo de las Fuerzas Armadas, operaciones con recursos de procedencia ilícita y contra la salud en la modalidad de posesión con fines de comercio en su variante de venta de fentanilo.","cds, los chapitos"
+642,263,,,False,"Presunta responsabilidad en los delitos de portación de arma de fuego de uso exclusivo de las Fuerzas Armadas, operaciones con recursos de procedencia ilícita y contra la salud en la modalidad de posesión con fines de comercio en su variante de venta de fentanilo.","cds, los chapitos"
+643,263,,,False,"Presunta responsabilidad en los delitos de portación de arma de fuego de uso exclusivo de las Fuerzas Armadas, operaciones con recursos de procedencia ilícita y contra la salud en la modalidad de posesión con fines de comercio en su variante de venta de fentanilo.","cds, los chapitos"
+644,263,,,False,"Presunta responsabilidad en los delitos de portación de arma de fuego de uso exclusivo de las Fuerzas Armadas, operaciones con recursos de procedencia ilícita y contra la salud en la modalidad de posesión con fines de comercio en su variante de venta de fentanilo.","cds, los chapitos"
+645,263,,,False,"Presunta responsabilidad en los delitos de portación de arma de fuego de uso exclusivo de las Fuerzas Armadas, operaciones con recursos de procedencia ilícita y contra la salud en la modalidad de posesión con fines de comercio en su variante de venta de fentanilo.","cds, los chapitos"
+646,264,Jesús Daniel N,,False,,"cds, los menores"
+647,264,Osmar Alonso N,,False,,"cds, los menores"
+648,264,,<18,False,,"cds, los menores"
+649,264,,,False,,"cds, los menores"
+650,264,,,False,,"cds, los menores"
+651,264,,,False,,"cds, los menores"
+652,264,,,False,,"cds, los menores"
+653,264,,,False,,"cds, los menores"
+654,265,,,False,,nan
+655,265,,,False,,nan
+656,265,,,False,,nan
+657,265,,,False,,nan
+658,265,,,False,,nan
+659,266,,,False,"Pertenecía a una célula delictiva, quienes operan en el municipio de Altar, Sonora.",nan
+660,266,,,False,"Pertenecía a una célula delictiva, quienes operan en el municipio de Altar, Sonora.",nan
+661,266,,,False,"Pertenecía a una célula delictiva, quienes operan en el municipio de Altar, Sonora.",nan
+662,266,,,False,"Pertenecía a una célula delictiva, quienes operan en el municipio de Altar, Sonora.",nan
+663,267,Ivan Fernando N,,False,"Cuenta con una orden de aprehensión por Delincuencia Organizada con la finalidad de cometer delitos contra la salud en la modalidad de quien extraiga del país algunos narcóticos comprendidos en la Ley General de Salud, perteneciente a una célula delictiva.",cjng
+664,268,Juan Enrique N,,False,Jefe operativo de un grupo delictivo. Es considerado uno de los principales generadores de violencia en el estado.,"cdg, los escorpiones"
+665,269,Luis Marcos N,,False,"Jefe de una célula delictiva generadora de violencia de la facción ""Los Mayos"" del Cártel del Pacífico","cds, los mayos"
+666,269,,,False,Los detenidos son responsables de privar de la vida a un elemento de la Agencia Ministerial de Investigación Criminal de la entidad.,"cds, los mayos"
+667,269,,,False,Los detenidos son responsables de privar de la vida a un elemento de la Agencia Ministerial de Investigación Criminal de la entidad.,"cds, los mayos"
+668,269,,,False,Los detenidos son responsables de privar de la vida a un elemento de la Agencia Ministerial de Investigación Criminal de la entidad.,"cds, los mayos"
+669,269,,,False,Los detenidos son responsables de privar de la vida a un elemento de la Agencia Ministerial de Investigación Criminal de la entidad.,"cds, los mayos"
+670,269,,,False,Los detenidos son responsables de privar de la vida a un elemento de la Agencia Ministerial de Investigación Criminal de la entidad.,"cds, los mayos"
+671,269,,,False,Los detenidos son responsables de privar de la vida a un elemento de la Agencia Ministerial de Investigación Criminal de la entidad.,"cds, los mayos"
+672,270,Eduardo N,,False,Cuenta con una orden de aprehensión por el delito de extorsión agravada de cobro de piso en la Central de Abastos de Acapulco,cida
+673,271,César Moisés N,39,False,"Está involucrado en la agresión del 18 de abril de 2025, en contra del personal de la Defensa Nacional, en Apaseo el Alto, Guanajuato, donde falleció un agente.",nan
+674,272,María del Rosario N,39,True,"Operadora del Cártel Jalisco Nueva Generación. Era buscada por autoridades de EE.UU (FBI) por tráfico de armas, drogas y personas; lavado de dinero y distribución de metanfetamina y fentanilo a través de nuestras fronteras.",cjng
+675,273,Armando N,,False,"Generador de violencia y jefe de plaza del Cártel Nuevo Imperio que opera en CDMX y EDOMEX. Se le relaciona con los delitos de secuestro, robo a transporte de carga, homicidios y venta de drogas; además de la compra de vehículos y propiedades para el grupo delictivo.",cartel nuevo imperio
+676,274,Jesús N,,False,"Integrante del Cártel Jalisco Nueva Generación. Se fugó del penal estatal el pasado 11 de marzo de 2023, junto con el líder delictivo Euler N ""El Rayo"".",cjng
+677,274,,,False,Integrante del Cártel Jalisco Nueva Generación.,cjng
+678,275,,,False,,nan
+679,276,,,False,,nan
+680,276,,,False,,nan
+681,277,Jonathan Enrique N,38,False,"Líder de la organización delictiva local Los Totoys, dedicada al narcomenudeo y extorsión.",los totoys
+682,277,Pedro N,24,False,Presunto integrante,los totoys
+683,277,Esteban N,41,False,Presunto integrante,los totoys
+684,277,Jonathan N,33,False,Presunto integrante,los totoys
+685,277,Dante N,25,False,Presunto integrante,los totoys
+686,277,Joshuan N,18,False,Presunto integrante,los totoys
+687,277,Laura N,57,False,Presunto integrante,los totoys
+688,277,,16,False,Presunto integrante,los totoys
+689,278,Mario Humberto N,,False,"Líder delictivo del grupo Los Escorpiones/CDG, encargado del secuestro, robo, extorsión, tráfico de armas y drogas, con zona de operación en Soto La Marina","cdg, los escorpiones"
+690,278,,,False,Presunto integrante,"cdg, los escorpiones"
+691,278,,,False,Presunto integrante,"cdg, los escorpiones"
+692,279,Francisco Alfredo Encinas Rosales,,False,Afin al grupo delictivo Los Demonios/Los Mayos/CDP,"cds, los mayos"
+693,280,Bernando N,,False,"Considerado generador de violencia afín a los Mayos/CDP, dedicado al tráfico de precursores quimicos y elaboración de pastillas de fentanilo de Culiacán, Sin., hacia EUA.","cds, los mayos"
+694,280,Franco Belisario N,,False,Presunto integrante,"cds, los mayos"
+695,280,,,False,Presunto integrante,"cds, los mayos"
+696,280,,,False,Presunto integrante,"cds, los mayos"
+697,280,,,False,Presunto integrante,"cds, los mayos"
+698,281,Jesús N,,True,"Integrante del Cártel de Sinaloa, facción Los Mayos, mismo que actualmente cuenta con orden de aprehensión con fines de extradición a Estados Unidos, por los delitos de asociación delictuosa, contra la salud y operaciones con recurso de procedencia ilícita. ","cds, los mayos"
+699,282,Alfredo N,,False,"Objetivo prioritario y afín al CJNG, con presencia en Zacatecas, así como operador de Audias Flores Silva ""Jardinero"", jefe regional en los Estados de Nayarit y Zacatecas, dedicado al tráfico de drogas, armas, extorsión, secuestro, y principal generador de violencia en el suroeste del estado de Zacatecas.",cjng
+700,282,Isidro Guadalupe N,,False,Funcionario público,cjng
+701,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+702,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+703,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+704,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+705,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+706,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+707,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+708,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+709,283,,,False,"Integrante de una célula criminal a quienes se les relaciona con los delitos de homicidio, extorsión y privación ilegal de la libertad.",cjng
+710,285,Agustín N,54,False,"Generador de violencia, administración de bares afines al Cártel y robo de hidrocarburos",cartel de santa rosa de lima
+711,285,Luis N,29,False,Presunto integrante,cartel de santa rosa de lima
+712,285,Rubí N,48,False,Presunto integrante,cartel de santa rosa de lima
+713,285,,,False,Presunto integrante,cartel de santa rosa de lima
+714,285,,,False,Presunto integrante,cartel de santa rosa de lima
+715,285,,,False,Presunto integrante,cartel de santa rosa de lima
+716,285,,,False,Presunto integrante,cartel de santa rosa de lima
+717,285,,,False,Presunto integrante,cartel de santa rosa de lima
+718,285,,,False,Presunto integrante,cartel de santa rosa de lima
+719,287,Axel Francisco N,,False,,nan
+720,287,Jorge Sergio N,,False,,nan
+721,288,Jorge Luis N,,False,"Objetivo prioritario y afín al CDN, con presencia en los municipios de Dr.González, Los Herreras, Los Ramones, Cerralvo, Melchor Ocampo, China y Gral.Bravo, N.L.",cdn
+722,288,,,False,Presunto integrante,cdn
+723,288,,,False,Presunto integrante,cdn
+724,288,,,False,Presunto integrante,cdn
+725,289,Alejandro N,30,False,Presunto integrante,cds
+726,289,Héctor Antonio N,24,False,Presunto integrante,cds
+727,289,Luis Alonso N,39,False,Presunto integrante,cds
+728,289,Jordy Eduvhey N,23,False,Presunto integrante,cds
+729,289,Horacio Adolfo N,29,False,Presunto integrante,cds
+730,289,Luis Enrique N,41,False,Presunto integrante,cds
+731,289,Efraín Humberto N,26,False,Presunto integrante,cds
+732,289,Heriberto N,27,False,Presunto integrante,cds
+733,289,Leonardo N,32,False,Presunto integrante,cds
+734,290,Jesús Epifanio Espinoza López,25,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+735,290,Arturo Bon Zavala,22,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+736,290,Jesús Iván Sote López,23,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+737,290,Dulce Vanesa Ram Zavala,22,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+738,290,,17,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+739,290,Gerardo Barrón Rodríguez,26,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+740,290,,17,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+741,290,,14,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+742,290,César Jesús Castillo Coleza,19,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+743,290,Cristián Uriarte Figueroa,21,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+744,290,Geovanny Lozano Angulo,24,False,"Considerado generador de violencia, integrante de una célula delictiva de sicarios, pertenecientes al Cártel de Sinaloa, facción ""Los Chapitos"".","cds, los chapitos"
+745,291,José Juan N,,True,"Líder del grupo delictivo Los Demonios, afín a la facción Los Mayos, del Cártel del Pacífico. ","cds, los demonios, los mayos"
+746,292,Ramón N,,False,Presunto integrante,los salazar
+747,292,Jesús David N,,False,Presunto integrante,los salazar
+748,292,Rubén Gilberto N,,False,Presunto integrante,los salazar
+749,293,Domingo Flores Álvarez,,False,"Orden de aprehensión por delito de homicidio doloso calificado, responsable del homicidio del ex Alcalde Saúl Reyes Rodríguez, ocurrido el pasado 16 de diciembre de 2022. El detenido está relacionado con el homicidio de Yesenia Lara Gutiérrez, candidata a la Presidencia Municipal por la coalición Morena-PVEM, ocurrido el pasado 11 de mayo de 2025.",nan
+750,294,Jose Luis N,,False,Jefe operativo en Poza Rica y ex miembro de la Fuerza Civil quien ocupa el tercer nivel en la estructura delictiva.,cjng
+751,294,,,False,Cuarto nivel en la estructura delictiva.,cjng
+752,294,,,False,Cuarto nivel en la estructura delictiva.,cjng
+753,294,,,False,Cuarto nivel en la estructura delictiva.,cjng
+754,294,,,False,Cuarto nivel en la estructura delictiva.,cjng
+755,294,,,False,Cuarto nivel en la estructura delictiva.,cjng
+756,294,,,False,Cuarto nivel en la estructura delictiva.,cjng
+757,294,,,False,Cuarto nivel en la estructura delictiva.,cjng
+758,295,Francisco N,,False,Jefe de plaza del CIDA,cida
+759,295,Israel N,,False,Presunto integrante,cida
+760,295,Pablo N,,False,Presunto integrante,cida
+761,297,Felipe N,,False,"Jefe de seguridad de Isidro N, objetivo prioritario del CJNG, con presencia en la Sierra de Amula en Jalisco, dedicado al tráfico de droga, armas, extorsión, secuestro y principal generador de violencia en los municipios de El Grullo, Tenamaxtlán, Unión de Tula, Autlan de Navarro, Ayutla, Tecolotlán y Juchitlán.",cjng
+762,297,Arturo Fabian N,,False,Presunto integrante,cjng
+763,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+764,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+765,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana.Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+766,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+767,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+768,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana.,los reyes
+769,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+770,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+771,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+772,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad mexicana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+773,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad mexicana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+774,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad mexicana.,los reyes
+775,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad mexicana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+776,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón. Exmilitar de nacionalidad mexicana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+777,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+778,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+779,298,,,False,Presunto integrante de un grupo delictivo encabezado por Alfonso Fernández Magallón de nacionalidad colombiana. Los detenidos están involucrados en el evento donde perdieron la vida 8 elementos del ejército por la explosión de una narcomina en los límites de Jalisco y Michoacán.,los reyes
+780,300,,,False,Presunto integrante,la barredora
+781,300,,,False,Presunto integrante,la barredora
+782,300,,,False,Presunto integrante,la barredora
+783,300,,,False,Presunto integrante,la barredora
+784,300,,,False,Presunto integrante,la barredora
+785,300,,,False,Presunto integrante,la barredora
+786,300,,,False,Presunto integrante,la barredora
+787,300,,,False,Presunto integrante,la barredora
+788,300,,,False,Presunto integrante,la barredora
+789,300,,,False,Presunto integrante,la barredora
+790,300,,,False,Presunto integrante,la barredora
+791,300,,,False,Presunto integrante,la barredora
+792,300,,,False,Presunto integrante,la barredora
+793,300,,,False,Presunto integrante,la barredora
+794,300,,,False,Presunto integrante,la barredora
+795,300,,,False,Presunto integrante,la barredora
+796,300,,,False,Presunto integrante,la barredora
+797,300,,,False,Presunto integrante,la barredora
+798,300,,,False,Presunto integrante,la barredora
+799,300,,,False,Presunto integrante,la barredora
+800,300,,,False,Presunto integrante,la barredora
+801,300,,,False,Presunto integrante,la barredora
+802,300,,,False,Presunto integrante,la barredora
+803,300,,,False,Presunto integrante,la barredora
+804,300,,,False,Presunto integrante,la barredora
+805,300,,,False,Presunto integrante,la barredora
+806,300,,,False,Presunto integrante,la barredora
+807,300,,,False,Presunto integrante,la barredora
+808,300,,,False,Presunto integrante,la barredora
+809,301,Jesús Manuel N,,False,"Jefe de plaza de Comalcalco. Responsables de por lo menos 10 ejecuciones en la región, así como de la venta de droga.",cjng
+810,301,,,False,Presunto integrante,cjng
+811,301,,,False,Presunto integrante,cjng
+812,302,Asai Antonio N,,False,"Orden de aprehensión por el homicidio de Yesenia Lara Gutiérrez, candidata a la alcaldía por el partido de Morena de citado lugar (suscitado el día 12/05/25).",nan
+813,303,José Antonio N,,False,"Generador de violencia en la región. El detenido era responsable de la distribución y venta de droga, así como homicidios y fungía como uno de los operadores de la célula delictiva ""Los Aquiles"".",los aquiles
+814,304,Christian N,,False,Relacionados con el delito de violación a la Ley Federal de Armas de Fuego y Explosivos.,nan
+815,304,Luis N,,False,Relacionados con el delito de violación a la Ley Federal de Armas de Fuego y Explosivos.,nan
+816,304,Luis N,,False,Relacionados con el delito de violación a la Ley Federal de Armas de Fuego y Explosivos.,nan
+817,305,,,False,Presunto integrante,cds
+818,306,Santos Rueda Zapata,,False,Jefe Operativo de Los Metros/CDG,"cdg, los metros"
+819,306,Jesús Alejandro Preciado Espinoza,,False,Presunto integrante,"cdg, los metros"
+820,307,Rubén Rojo Román,,False,"Persona de confianza de Jorge Humberto Figueroa Benítez ""Perris"", jefe de seguridad de la facción ""Los Menores"" del ""Cartel del Pacífico"" en el municipio de Culiacán, Sinaloa; generador de violencia de Navolato, Sinaloa.","cds, los menores"
+821,307,,,False,Presunto integrante,"cds, los menores"
+822,307,,,False,Presunto integrante,"cds, los menores"
+823,307,,,False,Presunto integrante,"cds, los menores"
+824,307,,,False,Presunto integrante,"cds, los menores"
+825,308,Jorge Humberto Figueroa Benítez,,False,"Objetivo prioritario, generador de violencia de Los Menores, CDP y responsable de las agresiones contra personal militar.","cds, los menores"
+826,308,,,False,,"cds, los menores"
+827,309,Juan Pablo Bastidas Erenas,,False,"Integrante de la Organización criminal del “Chapo Isidro”, considerado como blanco prioritario por ocupar el segundo nivel dentro de citada organización",chapo isidro
+828,311,Irwin N,,False,"Persona de confianza, jefe operativo y logístico de Jesús Alfredo N ""Mochomito"", líder de los Linces/Beltrán Leyva.",cartel de los beltran leyva
+829,312,Walter N,45,True,Era buscado por el FBI por el delito de homicidio y fuga ilegal para evitar el enjuiciamiento.,nan
+830,313,Alejandro N,,False,Lugarteniente y persona de confianza del líder de Pueblos Unidos/Gente del Koqui/La Barredora,"la barredora, pueblos unidos"
+831,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+832,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+833,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+834,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+835,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+836,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+837,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+838,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+839,313,,,False,Presunto integrante,"la barredora, pueblos unidos"
+840,314,Pablo Edwin N,,False,"Integrante del Cártel de los Arellano Félix. Las principales actividades de ""Flakito"" eran el tráfico de droga hacia los EUA, producción de drogas sintéticas, robo de drogas a otras organizaciones delictivas, cooptación de autoridades y usurpación de funciones públicas.",caf
+841,314,,,False,Presunto integrante,caf
+842,314,,,False,Presunto integrante,caf
+843,314,,,False,Presunto integrante,caf
+844,316,,,False,,nan
+845,316,Marco Antonio N,,False,"Operador de una célula delictiva. El detenido se encargaba de la distribución de droga, además de coordinar homicidios y actividades de vigilancia para la organización.","cds, los mayos"
+846,316,,,False,Presunto integrante,"cds, los mayos"
+847,317,Jesús Chávez García,,False,Relacionada con el tráfico de fentanilo,nan
+848,317,Irma Ayline Solís,,False,Relacionada con el tráfico de fentanilo,nan
+849,317,Carlos Alexis Fierro Sánchez,,True,Relacionada con el tráfico de fentanilo,nan
+850,322,Thania Guadalupe Jauregui,35,False,Presunto integrante,"cds, los mayos"
+851,322,Andrea León,19,False,Presunto integrante,"cds, los mayos"
+852,322,Omar Ulises Herrera,33,False,Presunto integrante,"cds, los mayos"
+853,322,Juan Carlos Cruz,30,False,Presunto integrante,"cds, los mayos"
+854,322,Javier Alexander Chávez,19,False,Presunto integrante,"cds, los mayos"
+855,322,Abel Francisco Canibzalez,28,False,Presunto integrante,"cds, los mayos"
+856,323,,,False,Presunto integrante,"cds, los mayos"
+857,324,,,False,,nan
+858,324,,,False,,nan
+859,324,,,False,,nan
+860,325,,,False,,nan
+861,325,,,False,,nan
+862,325,,,False,,nan
+863,326,Walter N,,False,Proveedor de armas y explosivos.,cjng
+864,327,Cirilo N,,False,"Hermano de Alejandro N ""El Botox"", jefe de plaza de la organización delictiva Blancos de Troya, con zona de operación en Apatzingán y Buenavista. Es uno de los principales generadores de violencia y se encargaba de recaudar cuotas a productores limoneros y empresarios de la entidad. ","los blancos de troya, los viagras"
+865,327,Servando N,,False,Presunto integrante,"los blancos de troya, los viagras"
+866,328,Máximo N,,False,Generador de violencia afín al CJNG,cjng
+867,328,Gabriela N,31,False,Presunto integrante,cjng
+868,328,José María,27,False,Presunto integrante,cjng
+869,329,Felipe Jesús N,,False,"Asumió el liderazgo del grupo criminal tras la captura de José Francisco N, alias Alfa 1. Operaba en Guanajuato y Querétaro, y se les relaciona con distribución de droga, homicidios y reclutamiento.",cártel del golfo
+870,329,Marcelino N,,False,Presunto integrante,cártel del golfo
+871,330,,,False,Presunto integrante,"cds, los mayos"
+872,330,,,False,Presunto integrante,"cds, los mayos"
+873,330,,,False,Presunto integrante,"cds, los mayos"
+874,330,,,False,Presunto integrante,"cds, los mayos"
+875,330,,,False,Presunto integrante,"cds, los mayos"
+876,330,,,False,Presunto integrante,"cds, los mayos"
+877,330,,,False,Presunto integrante,"cds, los mayos"
+878,330,,,False,Presunto integrante,"cds, los mayos"
+879,330,,,False,Presunto integrante,"cds, los mayos"
+880,330,,,False,Presunto integrante,"cds, los mayos"
+881,330,,,False,Presunto integrante,"cds, los mayos"
+882,330,,,False,,nan
+883,330,,,False,,nan
+884,330,,,False,,nan
+885,330,,,False,,nan
+886,330,,,False,,nan
+887,330,,,False,,nan
+888,331,Juan Manuel Pérez Gil,38,False,Presunto integrante,"cártel de sinaloa, los mayos"
+889,331,Juan Francisco Plata Pérez,32,False,Presunto integrante,"cártel de sinaloa, los mayos"
+890,331,Erik Rentería Félix,32,False,Presunto integrante,"cártel de sinaloa, los mayos"
+891,331,José María González Yáñez,31,False,Presunto integrante,"cártel de sinaloa, los mayos"
+892,331,Alán Abel Bernal González,29,False,Presunto integrante,"cártel de sinaloa, los mayos"
+893,331,Víctor Hugo Rocha Pacheco,28,False,Presunto integrante,"cártel de sinaloa, los mayos"
+894,331,Andy Erubiel Medina López,27,False,Presunto integrante,"cártel de sinaloa, los mayos"
+895,331,Elián de Jesús Martínez Suarez,25,False,Presunto integrante,"cártel de sinaloa, los mayos"
+896,331,Sergio Ramón García Oliva,23,False,Presunto integrante,"cártel de sinaloa, los mayos"
+897,331,José Carlos Aguirre Hernández,19,False,Presunto integrante,"cártel de sinaloa, los mayos"
+898,331,José Luis Ozuna Saboria,18,False,Presunto integrante,"cártel de sinaloa, los mayos"
+899,332,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+900,332,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+901,332,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+902,332,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+903,332,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+904,336,Cirio N,,False,Presunto cabecilla del grupo delictivo de huachicol,nan
+905,336,Sergio N,,False,Presunto integrante del grupo delictivo de huachicol,nan
+906,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+907,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+908,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+909,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+910,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+911,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+912,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+913,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+914,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+915,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+916,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+917,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+918,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+919,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+920,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+921,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+922,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+923,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+924,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+925,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+926,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+927,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+928,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+929,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+930,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+931,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+932,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+933,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+934,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+935,336,,,False,Presunto integrante del grupo delictivo de huachicol,nan
+936,337,,,False,,nan
+937,337,,,False,,nan
+938,337,,,False,,nan
+939,337,,,False,,nan
+940,337,,,False,,nan
+941,337,,,False,,nan
+942,337,,,False,,nan
+943,337,,,False,,nan
+944,337,,,False,,nan
+945,337,,,False,,nan
+946,337,,,False,,nan
+947,339,Jesús Santiago N,,False,Presunto integrante,cjng
+948,339,,,False,Presunto integrante,cjng
+949,339,,,False,Presunto integrante,cjng
+950,340,Eduardo Maclovio N,,False,Vinculado con la Familia Michoacana y generador de violencia en la zona norte de Guerrero,la familia michoacana
+951,341,,,False,Presunto integrante,nuevo cartel de juarez
+952,341,,,False,Presunto integrante,nuevo cartel de juarez
+953,341,Salvador Humberto N,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+954,341,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+955,341,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+956,342,Emiliano N,,False,Persona generadora de violencia en la entidad,cdn
+957,342,José N,,True,Persona generadora de violencia en la entidad,cdn
+958,342,,,False,Persona generadora de violencia en la entidad,cdn
+959,342,,,False,Persona generadora de violencia en la entidad,cdn
+960,342,,,False,Persona generadora de violencia en la entidad,cdn
+961,342,,,False,Persona generadora de violencia en la entidad,cdn
+962,342,,,False,Persona generadora de violencia en la entidad,cdn
+963,342,,,False,Persona generadora de violencia en la entidad,cdn
+964,342,,,False,Persona generadora de violencia en la entidad,cdn
+965,343,,,False,Presunto integrante,cds
+966,343,,,False,,nan
+967,343,,,False,,nan
+968,344,,,False,,nan
+969,344,,,False,,nan
+970,344,,,False,,nan
+971,344,,,False,,nan
+972,344,,,False,,nan
+973,345,José Manuel N,,False,"Identificado como generador de violencia en Culiacán, dedicado a la distribución de droga y coordinar homicidios de integrantes de grupos rivales, además de ser uno de los responsables de reclutar personal para el grupo delictivo.","cds, los chapitos"
+974,345,,,False,Presunto integrante,"cds, los chapitos"
+975,345,,,False,Presunto integrante,"cds, los chapitos"
+976,345,,,False,Presunto integrante,"cds, los chapitos"
+977,345,,,False,Presunto integrante,"cds, los chapitos"
+978,345,,,False,Presunto integrante,"cds, los chapitos"
+979,345,,,False,Presunto integrante,"cds, los chapitos"
+980,346,,,False,,nan
+981,346,,,False,,nan
+982,346,,,False,,nan
+983,346,,,False,,nan
+984,346,,,False,,nan
+985,346,,,False,,nan
+986,346,,,False,,nan
+987,346,,,False,,nan
+988,346,,,False,,nan
+989,346,,,False,,nan
+990,346,,,False,,nan
+991,346,,,False,,nan
+992,346,,,False,,nan
+993,346,,,False,,nan
+994,346,,,False,,nan
+995,346,,,False,,nan
+996,346,,,False,,nan
+997,346,,,False,,nan
+998,346,,,False,,nan
+999,346,,,False,,nan
+1000,346,,,False,,nan
+1001,346,,,False,,nan
+1002,346,,,False,,nan
+1003,347,,,False,Acusado por el delito de extorsión,nan
+1004,347,,,False,Acusado por el delito de extorsión,nan
+1005,348,Luis Enrique N,,False,Acusado por el delito de extorsión,nan
+1006,348,Osvaldo N,,False,Acusado por el delito de extorsión,nan
+1007,348,Jorge Iván N,,False,Acusado por el delito de extorsión,nan
+1008,348,Cruz Antonio N,,False,Acusado por el delito de extorsión,nan
+1009,349,,,False,Detenido en flagrancia extorsionador que operaba en la región,nan
+1010,349,,,False,Detenido en flagrancia extorsionador que operaba en la región,nan
+1011,349,,,False,Detenido en flagrancia extorsionador que operaba en la región,nan
+1012,350,Juan Carlos N,,False,Cuenta con una orden de aprehensión por extorsión,nan
+1013,350,Efraín N,,False,Detenido en seguimiento a una denuncia anónima al 089,nan
+1014,351,Yosafath N,,False,Cuenta con orden de aprehensión. Principal operador de una célula delictiva dedicada a la extorsión mediante la modalidad de secuestro virtual.,nan
+1015,351,,,False,Cuenta con orden de aprehensión.,nan
+1016,351,,,False,,nan
+1017,351,,,False,,nan
+1018,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1019,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1020,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1021,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1022,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1023,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1024,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1025,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1026,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1027,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1028,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1029,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1030,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1031,352,,,False,"Detención en flagrancia, a quien se le vincula con el delito de extorsión, cobro de piso, narcomenudeo y portación de arma de fuego, al servicio del grupo delictivo La Barredora",la barredora
+1032,353,Gerardo N,,False,"Líder de una célula delictiva bajo el mando de Edwin Antonio ""Max"" y/o ""Oso"" (detenido en octubre de 2024), quien es uno de los principales generadores de violencia en Tijuana.",cds
+1033,353,Alfonso N,,False,Objetivo prioritario y generador de violencia,"cds, los mayos"
+1034,353,,,False,Presunto integrante,cds
+1035,353,,,False,Presunto integrante,cds
+1036,354,José Luis N,,False,Generador de violencia en la región,nan
+1037,354,,,False,Presunto integrante,"cjng, los h"
+1038,354,,,False,Presunto integrante,"cjng, los h"
+1039,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1040,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1041,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1042,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1043,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1044,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1045,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1046,354,,,False,"Presunto integrante de una célula delictiva independiente dedicada al secuestro, robo de vehículos, personas y negocios",nan
+1047,354,,<18,False,Presunto integrante,"cjng, la familia"
+1048,354,,<18,False,Presunto integrante,"cjng, la familia"
+1049,354,,<18,False,Presunto integrante,"cjng, la familia"
+1050,354,,,False,Presunto integrante,"cjng, la familia"
+1051,354,,,False,Presunto integrante,"cjng, la familia"
+1052,354,,,False,Presunto integrante,"cjng, la familia"
+1053,354,,,False,Presunto integrante,"cjng, la familia"
+1054,354,,,False,Presunto integrante,"cjng, la familia"
+1055,354,,,False,Presunto integrante,"cjng, la familia"
+1056,354,,,False,Presunto integrante,"cjng, la familia"
+1057,354,,,False,Presunto integrante,"cjng, la familia"
+1058,354,,,False,Presunto integrante,"cjng, la familia"
+1059,354,,,False,Presunto integrante,"cjng, la familia"
+1060,354,,,False,Presunto integrante,"cjng, la familia"
+1061,354,,,False,Presunto integrante,"cjng, la familia"
+1062,354,,,False,Presunto integrante,"cjng, la familia"
+1063,354,,,False,Presunto integrante,"cjng, la familia"
+1064,354,,,False,Presunto integrante,"cjng, la familia"
+1065,354,,,False,Presunto integrante,"cjng, la familia"
+1066,354,,,False,Presunto integrante,"cjng, la familia"
+1067,354,,,False,Presunto integrante,"cjng, la familia"
+1068,354,,,False,Presunto integrante,"cjng, la familia"
+1069,354,,,False,Presunto integrante,"cjng, la familia"
+1070,354,,,False,Presunto integrante,"cjng, la familia"
+1071,354,,,False,Presunto integrante,"cjng, la familia"
+1072,354,,,False,Presunto integrante,"cjng, la familia"
+1073,355,,,False,Presunto integrante,cartel de santa rosa de lima
+1074,355,,,False,Presunto integrante,cartel de santa rosa de lima
+1075,355,,,False,Presunto integrante,cartel de santa rosa de lima
+1076,355,,,False,Presunto integrante,cartel de santa rosa de lima
+1077,355,,,False,Presunto integrante,cartel de santa rosa de lima
+1078,356,,,False,"Presunto integrante. Subordinado a Angel Gustavo N ""Flaco"" y/o ""Cachillas"", identificados como generadores de violencia en General Treviño, Cerralvo y Agualeguas",cdn
+1079,356,,,False,Presunto integrante,cdn
+1080,357,Hiram N,,False,Se le vincula con actividades de extorsión y cobro de piso.,cjng
+1081,357,Jesús Alberto N,,False,Se le vincula con actividades de extorsión y cobro de piso.,cjng
+1082,357,Evelyn N,,False,Se le vincula con actividades de extorsión y cobro de piso.,cjng
+1083,357,Arturo N,,False,"Responsable del delito de extorsión, secuestro, homicidio, venta de droga y quema de OXXO's",la barredora
+1084,357,,,False,Presunto integrante,la barredora
+1085,357,,,False,Presunto integrante,la barredora
+1086,357,,,False,Presunto integrante,la barredora
+1087,357,,,False,Presunto integrante,la barredora
+1088,357,,,False,Presunto integrante,la barredora
+1089,357,,,False,Presunto integrante,la barredora
+1090,357,Ulises N,,False,"Uno de los líderes de La Barredora y responsable de la violencia en la entidad; desde 2024 cuenta con orden de aprehensión por asociación delictuosa y se le relaciona con extorsiones, secuestro, trasiego de droga y robo de combustible; fue expolicía federal y mano derecha del ex secretario de Seguridad Pública de Tabasco, Hernán Bermúdez Requena",la barredora
+1091,358,Gustavo Aldair,,False,"Presunto Jefe del ""Cartel Nuevo Imperio"" y generador de violencia en la CDMX, EDOMEX y Morelos",cartel nuevo imperio
+1092,358,,,False,Presunto integrante,cartel nuevo imperio
+1093,358,,,False,Presunto integrante,cartel nuevo imperio
+1094,358,,,False,Presunto integrante,cartel nuevo imperio
+1095,358,,,False,Presunto integrante,cartel nuevo imperio
+1096,359,,,False,"Expolicía que contaba con orden de aprehensión, el cual se encargaba de dar informaci´øn y protección a grupos criminales, además de obstaculizar investigaciones relacionadas con homicidio y distribución de droga. También se le relaciona con agresiones y homicidios de policías de la entidad.",nan
+1097,359,,,False,"Expolicía que contaba con orden de aprehensión, el cual se encargaba de dar informaci´øn y protección a grupos criminales, además de obstaculizar investigaciones relacionadas con homicidio y distribución de droga. También se le relaciona con agresiones y homicidios de policías de la entidad.",nan
+1098,359,,,False,"Expolicía que contaba con orden de aprehensión, el cual se encargaba de dar informaci´øn y protección a grupos criminales, además de obstaculizar investigaciones relacionadas con homicidio y distribución de droga. También se le relaciona con agresiones y homicidios de policías de la entidad.",nan
+1099,359,,,False,"Expolicía que contaba con orden de aprehensión, el cual se encargaba de dar informaci´øn y protección a grupos criminales, además de obstaculizar investigaciones relacionadas con homicidio y distribución de droga. También se le relaciona con agresiones y homicidios de policías de la entidad.",nan
+1100,360,Eduardo Alberto N,,False,"Líder del grupo delictivo, generador de violencia y objetivo prioritario",los alfas
+1101,360,Jesús N,,False,Presunto integrante,los alfas
+1102,360,Enrique N,,False,Presunto integrante,los alfas
+1103,360,Antonio N,,False,Presunto integrante,los alfas
+1104,360,Iván N,,False,Presunto integrante,los alfas
+1105,360,Osvaldo N,,False,Presunto integrante,los alfas
+1106,360,Jovany N,,False,Presunto integrante,los alfas
+1107,360,Enrique N,,False,Presunto integrante,los alfas
+1108,360,Mario N,,False,Presunto integrante,los alfas
+1109,360,Margarito N,,False,Presunto integrante,los alfas
+1110,360,Ángel Luis N,,False,Presunto integrante,los alfas
+1111,360,César Edwin N,,False,Presunto integrante,los alfas
+1112,360,Arturo César N,,False,Presunto integrante,los alfas
+1113,360,Rodolfo N,,False,Presunto integrante,los alfas
+1114,360,Yaridza N,,False,Presunto integrante,los alfas
+1115,360,Gabriela Marciela N,,False,Presunto integrante,los alfas
+1116,360,Antonia N,,False,Presunto integrante,los alfas
+1117,360,Blanca Esthela N,,False,Presunto integrante,los alfas
+1118,360,Rosa Izela N,,False,Presunto integrante,los alfas
+1119,360,Karen América N,,False,Presunto integrante,los alfas
+1120,360,Leslye N,,False,Presunto integrante,los alfas
+1121,360,Alejandra N,,False,Presunto integrante,los alfas
+1122,360,Elizabeth N,,False,Presunto integrante,los alfas
+1123,360,Nélida Alejandra N,,False,Presunto integrante,los alfas
+1124,360,,,False,Presunto integrante,los alfas
+1125,360,,,False,Presunto integrante,los alfas
+1126,360,,,False,Presunto integrante,los alfas
+1127,360,,,False,"Objetivo relevante, con orden de aprehensión por los delitos de secuestro y extorsión.",nan
+1128,360,,,False,"Objetivo relevante, con orden de aprehensión por los delitos de secuestro y extorsión.",nan
+1129,360,,,False,"Objetivo relevante, con orden de aprehensión por los delitos de secuestro y extorsión.",nan
+1130,360,,,False,"Objetivo relevante, con orden de aprehensión por los delitos de secuestro y extorsión.",nan
+1131,360,,,False,"Objetivo relevante, con orden de aprehensión por los delitos de secuestro y extorsión.",nan
+1132,360,,,False,"Objetivo relevante, con orden de aprehensión por los delitos de secuestro y extorsión.",nan
+1133,360,,,False,"Objetivo relevante, con orden de aprehensión por los delitos de secuestro y extorsión.",nan
+1134,361,José Gerardo N,,False,"Acusado por el delito de extorsión en Quintana Roo, líder de una célula delictiva dedicada a la extorsión y secuestro",nan
+1135,362,José Luis N,,False,"Integrante de segundo nivel del CJNG y familiar de Nemesio N ""El Mencho"", con fines de extradición a los Estados Unidos, por narcotráfico, y conspiración para la distribución de sustancias controladas y precursores.",cjng
+1136,364,Dylan Samuel N,,False,"Integrante de Los Malportados/Cartel Nuevo Imperio, con zona de operaciones en CDMX, Estado de México, Morelos y Guerero. Es acusado de feminicidio, homicidios, extorsión, narcomenudeo y delincuencia organizada.","cartel nuevo imperio, los malportados"
+1137,365,Héctor Agustín N,,False,Jefe de plaza del CJNG,cjng
+1138,365,Luis Diego N,,False,Identificado como el principal operador financiero de la estructura criminal.,cjng
+1139,365,Adily Paola N,,False,Identificada como operadora financiera,cjng
+1140,365,Bernardo Enrique N,,False,Señalado como el encargado de la estructura logística,cjng
+1141,365,Javier Othón N,,False,Identificado como el comprador y vendedor de armas para su distribución,cjng
+1142,365,Héctor Alejandro N,,False,Presunto encargado de modificar y elaborar piezas de armas,cjng
+1143,365,Kevin Darío N,,False,Señalado como comprador y vendedor de armas,cjng
+1144,365,Salvador N,,False,Estaría encargado de distribuir y modificar armas,cjng
+1145,365,Santiago de Jesús N,,False,Identificado como vendedor minorista de armas en Nayarit.,cjng
+1146,365,Fernando Israel N,,False,Señalado por comprar y vender armas para su distribución,cjng
+1147,365,,,False,Presunto integrante,cjng
+1148,365,,,False,Presunto integrante,cjng
+1149,365,,,False,Presunto integrante,cjng
+1150,365,,,False,Presunto integrante,cjng
+1151,367,Ismael N,,False,"Operador del CJNG bajo las órdenes de Erick N ""85"" detenido el pasado 6 de septiembre del 2022, fundador del CJNG y persona de confianza de ""Mencho""",cjng
+1152,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1153,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1154,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1155,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1156,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1157,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1158,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1159,368,,,False,"Presunto integrante del Cártel del Noreste. Subordinado a Yurem Gael N ""Conejo"", generador de violencia",cdn
+1160,370,Víctor Abraham N,,False,"Objetivo de Segundo Nivel, vinculado al trasiego de droga vía aérea para una facción delictiva de Fausto Isidro ""Chapo Isidro""",chapo isidro
+1161,371,Elder N,,False,"Objetivo prioritario, debido a su participación en el robo de diésel a través de la extracción ilegal de combustible de barcos que transportaban hidrocarburos",nan
+1162,372,,,False,Persona presunta infractora de la ley,nan
+1163,372,,,False,Persona presunta infractora de la ley,nan
+1164,372,,,False,Persona presunta infractora de la ley,nan
+1165,372,,,False,Persona presunta infractora de la ley,nan
+1166,372,,,False,Persona presunta infractora de la ley,nan
+1167,372,,,False,Persona presunta infractora de la ley,nan
+1168,372,,,False,Persona presunta infractora de la ley,nan
+1169,372,,,False,Persona presunta infractora de la ley,nan
+1170,372,,,False,,nan
+1171,372,,,False,,nan
+1172,372,,,False,,nan
+1173,372,,,False,,nan
+1174,372,,,False,,nan
+1175,372,,,False,,nan
+1176,373,Gualberto N,,False,"Considerado objetivo prioritario, toda vez que era líder de un grupo delictivo dedicado al robo de hidrocarburo en el Municipio de Ixtacuixtla, Tlaxcala, San Martín Texmelucan, San Matías Tlalancaleca y Tlahuapan, Puebla",nan
+1177,374,Israel N,,False,"Líder de la célula delictiva Los Toluqueños y/o Los del Chorizo, grupo generador de violencia dedicado al cobro de cuotas a comerciantes de los mercados",los toluqueños
+1178,375,,,False,"Relacionado con el secuestro de una persona el pasado 10 de agosto en Tacámbaro, acusados por los delitos de extorsión y secuestro.",nan
+1179,375,,,False,"Relacionado con el secuestro de una persona el pasado 10 de agosto en Tacámbaro, acusados por los delitos de extorsión y secuestro.",nan
+1180,375,,,False,"Relacionado con el secuestro de una persona el pasado 10 de agosto en Tacámbaro, acusados por los delitos de extorsión y secuestro.",nan
+1181,377,,,False,Presunto integrante,cártel de sinaloa
+1182,377,,,False,Presunto integrante,cártel de sinaloa
+1183,377,,,False,Presunto integrante de nacionalidad estadounidense,nuevo cartel de juarez
+1184,378,,<18,False,Presunto integrante,nueva empresa
+1185,378,,<18,False,Presunto integrante,nueva empresa
+1186,378,,,False,Presunto integrante,nueva empresa
+1187,378,,,False,Presunto integrante,nueva empresa
+1188,378,,,False,Presunto integrante,nueva empresa
+1189,378,,,False,Presunto integrante,nueva empresa
+1190,378,,,False,Presunto integrante,nueva empresa
+1191,378,,,False,Presunto integrante,nueva empresa
+1192,378,,,False,Presunto integrante,nueva empresa
+1193,378,,,False,Presunto integrante,nueva empresa
+1194,378,,,False,Presunto integrante,nueva empresa
+1195,378,,,False,Presunto integrante,nueva empresa
+1196,378,,,False,Presunto integrante,nueva empresa
+1197,378,,,False,Presunto integrante,nueva empresa
+1198,378,Rubén N,,False,Principal generador de violencia,cjng
+1199,378,,,False,Presunto integrante,cjng
+1200,378,,,False,Presunto integrante,cjng
+1201,378,,,False,Presunto integrante,cjng
+1202,378,,,False,Presunto integrante,cjng
+1203,378,,,False,Presunto integrante,cjng
+1204,378,,,False,Presunto integrante,cjng
+1205,378,,,False,Presunto integrante,cjng
+1206,378,,,False,Presunto integrante,cjng
+1207,379,Gabriel N,,True,"Cuenta con una orden de extradición y es uno de los más buscados por autoridades de Estados Unidos al estar relacionado con feminicidio, robo y disponer de forma indebida de recursos y valores de los clientes de las instituciones de crédito. ",nan
+1208,379,René N,,False,"Objetivo prioritario integrante de Los Rusos, dedicado a actividades de sicariato y venta de narcóticos","cártel de sinaloa, los rusos"
+1209,380,,,False,Presunto integrante,cártel de sinaloa
+1210,381,Geovanny N,,False,Operador logístico y financiero de una célula delictiva de La Barredora,la barredora
+1211,381,Narciso N,,False,Presunto responsable de un multihomicidio en el municipio de Centla,nan
+1212,382,Leonel N,,False,"Afín a la facción ""Los Chapitos""",nan
+1213,382,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1214,382,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1215,382,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1216,382,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1217,382,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1218,382,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1219,382,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1220,383,,<18,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1221,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1222,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1223,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1224,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1225,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1226,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1227,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1228,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1229,383,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1230,383,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1231,383,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1232,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1233,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1234,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1235,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1236,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1237,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1238,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1239,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1240,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1241,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1242,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1243,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1244,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1245,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1246,384,,,False,Acusado por los delitos de posesión ilícita de hidrocarburos y delincuencia organizada.,nan
+1247,385,,,False,"Presunto integrante, efectuaba actividades de sicariato y cobro de piso, en el Mercado Central de la colonia ""Equipamiento""","cártel de sinaloa, los rusos"
+1248,385,,,False,"Presunto integrante, efectuaba actividades de sicariato y cobro de piso, en el Mercado Central de la colonia ""Equipamiento""","cártel de sinaloa, los rusos"
+1249,386,Julio N,,False,"Líder del grupo delictivo Cártel de los Toscano, relacionados con extorsiones, agresiones armadas, ejecuciones, narcomenudeo y colocación de mantas para intimidar a integrantes de grupos rivales",cartel de los toscano
+1250,388,,,False,Presunto integrante,cártel de sinaloa
+1251,388,José Luis N,,False,Generador de violencia y líder de una célula dedicada al tráfico de precursores químicos y robo de vehículos,"cártel de sinaloa, los menores"
+1252,389,Luis Alberto N,,False,Objetivo prioritario y jefe de plaza,"cártel de sinaloa, los mayos"
+1253,389,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1254,389,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1255,389,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1256,389,,,False,Presunto integrante,"cártel de sinaloa, los mayos"
+1257,390,Nelson Arturo N,,False,"Operador de la organización criminal Tren de Aragua en el país, a quien se le considera autor intelectual y material de diversos feminicidios.",tren de aragua
+1258,390,,,False,"Cuenta con orden de aprehensión por el delito de trata de personas y delincuencia organizada, y se les relaciona con la venta de narcóticos, homicidio, secuestro y extorsión, con zona de operación en Puebla, Morelos, Estado de México y diversas alcaldías de la Ciudad de México",tren de aragua
+1259,390,,,False,"Cuenta con orden de aprehensión por el delito de trata de personas y delincuencia organizada, y se les relaciona con la venta de narcóticos, homicidio, secuestro y extorsión, con zona de operación en Puebla, Morelos, Estado de México y diversas alcaldías de la Ciudad de México",tren de aragua
+1260,391,Roque Miguel N,,False,Generador de violencia,cida
+1261,392,,,False,,nan
+1262,392,,,False,,nan
+1263,392,,,False,,nan
+1264,392,,,False,,nan
+1265,392,,,False,,nan
+1266,393,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1267,393,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1268,393,,,False,Presunto integrante,"cártel de sinaloa, los chapitos"
+1269,394,,,False,Presunto integrante,"cártel de sinaloa, los rusos"
+1270,394,,,False,Presunto integrante,"cártel de sinaloa, los rusos"
+1271,395,,,False,Presunto integrante,"cártel de sinaloa, los rusos"
+1272,395,,,False,Presunto integrante,"cártel de sinaloa, los rusos"
+1273,396,,,False,,nan
+1274,396,,,False,,nan
+1275,396,,,False,,nan
+1276,397,,,False,,nan
+1277,397,,,False,,nan
+1278,397,,,False,,nan
+1279,397,,,False,,nan
+1280,397,,,False,,nan
+1281,397,,,False,,nan
+1282,397,,,False,,nan
+1283,397,,,False,,nan
+1284,397,,,False,,nan
+1285,397,,,False,,nan
+1286,397,,,False,,nan
+1287,397,,,False,,nan
+1288,400,,,False,Presunto integrante,la barredora
+1289,400,,,False,Presunto integrante,la barredora
+1290,400,,,False,Presunto integrante,la barredora
+1291,401,,,False,"Persona dedicada a préstamos ""gota a gota"", tráfico de drogas, robo y despojo",las bonitas
+1292,401,,,False,"Persona dedicada a préstamos ""gota a gota"", tráfico de drogas, robo y despojo",las bonitas
+1293,401,,,False,"Persona dedicada a préstamos ""gota a gota"", tráfico de drogas, robo y despojo",las bonitas
+1294,401,,,False,"Persona dedicada a préstamos ""gota a gota"", tráfico de drogas, robo y despojo",las bonitas
+1295,401,,,False,"Persona dedicada a préstamos ""gota a gota"", tráfico de drogas, robo y despojo",las bonitas
+1296,402,Ricardo Daniel N,,False,Delito de extorsión y secuestro contra locatarios en la Plaza de la Tecnología,cjng
+1297,402,,,False,Delito de extorsión y secuestro contra locatarios en la Plaza de la Tecnología,cjng
+1298,402,,,False,Delito de extorsión y secuestro contra locatarios en la Plaza de la Tecnología,cjng
+1299,402,,,False,Delito de extorsión y secuestro contra locatarios en la Plaza de la Tecnología,cjng
+1300,403,Gustavo N,,False,"Jefe operativo de La Barredora/CJNG, objetivo prioritario del Gobierno Federal y del Estado de Guanajuato","cjng, la barredora"
+1301,404,Genaro N,,False,"Generador de violencia, vinculado a homicidios, narcomenudeo, robo en cajeros, extorsión y la privación de la libertad de 2 agentes de la SSPC en Michoacán.",nan
