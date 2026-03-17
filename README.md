@@ -41,6 +41,10 @@ gunicorn app:server
 
 Si vas a usar Plotly Cloud, el archivo `plotly-cloud.toml` ya está incluido en el repositorio.
 
+Despliegue activo en Plotly:
+
+- https://a99d28fb-5aca-4020-b5aa-3f341258e4bc.plotly.app/
+
 ## Limpieza y actualización de datos
 
 El script de limpieza se ejecuta de forma explícita:
